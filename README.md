@@ -29,6 +29,30 @@ HPM6E8Y 한 칩으로 만든 소형 EtherCAT 슬레이브 개발보드입니다.
 | 전원 | USB-C 5 V (두 포트 중 아무 쪽이나, 동시 연결 가능) |
 | 기판 | 90 × 68.58 mm, 4층, 1.6 mm, M3 홀 4개 (간격 84 × 62.58 mm) |
 
+## MCU: HPM6E8YIGN1
+
+HPMicro 가 2025년 1월 CES 에서 [발표한](https://www.hpmicro.com/en/about-oar/news/company-news/260) HPM6E8Y 시리즈입니다. HPM6E00 계열 가운데 이더넷 PHY 와 플래시를 함께 넣은 제품입니다.
+
+| 항목 | MCU 사양 | 이 보드에서 |
+|---|---|---|
+| CPU | RISC-V(RV32-IMAFDCBP) 듀얼 코어 600 MHz, 배정밀도 FPU, DSP | 24 MHz 크리스털 |
+| 캐시·로컬 메모리 | 코어마다 L1 명령/데이터 캐시 32 KB씩, ILM/DLM 256 KB씩 | |
+| SRAM | 총 2080 KB (ILM/DLM 포함) | |
+| 플래시 | 내장 4 MB | 부팅과 프로그램용. 저장용 16 MB 는 별도 |
+| EtherCAT | 슬레이브 컨트롤러(ESC) 3포트 | 2포트 (P0 IN, P1 OUT) |
+| 이더넷 | 100M PHY 2개 내장, 기가비트 TSN 스위치(외부 3 + 내부 1포트), 기가비트 MAC 1개 | 100M RJ45 2개. 기가비트는 배선하지 않음 |
+| USB | USB 2.0 OTG 1개, HS PHY 내장 | USB-C (USB) |
+| CAN-FD | 8개 | 4채널 온보드 (MCAN4~7) |
+| UART / SPI / I2C | 17 / 8 / 8개 | 확장 헤더, JTAG, DBG, QWIIC |
+| ADC | 16비트 2 MSPS 4개 (12비트 4 MSPS 설정 가능) | EXT-L 의 24핀 |
+| 모터 제어 | 고해상도 PWM(100 ps) 4×8채널, 엔코더 입력(QEI)·출력(QEO)·시리얼 엔코더(SEI) 각 4개, 리졸버(RDC) 2개, SDM 2×4채널 | 확장 헤더에 PWM0·1·3, QEI0, SEI0~3, RDC1 의 일부 신호 |
+| 연산 가속 | FFT/FIR 가속기(FFA), 프로그래머블 로직(PLB) | |
+| 보안 | AES-128/256, SHA-256, 난수 발생기, 보안 부팅 | |
+| GPIO | 148개 (BGA196, 내장 PHY 가 쓰는 12개 포함) | 확장 헤더 68개 |
+| 동작 온도 | -40 ~ 105 °C (주변 온도) | MCU 기준. 보드는 다른 부품에 따라 달라짐 |
+
+출처: [HPM6E00 데이터시트 Rev0.10](https://www.hpmicro.com/Public/Uploads/uploadfile/files/20250414/HPM6E00DSV010.pdf) (중국어)
+
 ## 블록도
 
 <a href="docs/images/block.svg"><img src="docs/images/block.svg" width="900" alt="BARAM-ECAT-H6E 블록도. HPM6E8Y 를 중심으로 왼쪽에 RJ45, USB-C, JTAG, 오른쪽에 CAN-FD, 플래시, EEPROM, QWIIC, 위아래에 확장 헤더, 맨 아래에 전원 흐름"></a>
