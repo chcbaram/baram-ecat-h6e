@@ -229,3 +229,7 @@ DBG 포트로는 ISP 를 할 수 없습니다. 부트롬이 쓰는 UART 는 UART
 | [`tools/easyeda`](tools/easyeda/README.md) | 회로도·PCB 생성, 배선, 검사 스크립트 |
 
 그림과 확장 헤더 표는 `python3 docs/images/gen_images.py` 로 다시 만듭니다.
+
+## 라이선스
+
+[MIT](LICENSE)
