@@ -1,0 +1,144 @@
+{
+  "name": "BARAM-ECAT-H6E",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-25 00:19:08",
+  "updated_at": "2026-12-25 00:19:08",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "HPM6E8Y EtherCAT dev board",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "6a025733d3884d2e",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "35a7ede1607e77f1": {
+        "uuid": "35a7ede1607e77f1",
+        "title": "ECAT-H6E",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "73def60d5dd986dc": {
+        "uuid": "73def60d5dd986dc",
+        "name": "SCH-ECAT-H6E",
+        "board": "35a7ede1607e77f1",
+        "source": "",
+        "version": "1798140315125",
+        "updateTime": 1798140315125
+      }
+    },
+    "sheets": {
+      "ee5a51ddde47f334": {
+        "uuid": "ee5a51ddde47f334",
+        "title": "CAN",
+        "schematic_uuid": "73def60d5dd986dc",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798140302801",
+        "updateTime": 1798140302801
+      },
+      "8cb25d299b751c71": {
+        "uuid": "8cb25d299b751c71",
+        "title": "DEVICES",
+        "schematic_uuid": "73def60d5dd986dc",
+        "zIndex": 6,
+        "source": "",
+        "version": "1798140308786",
+        "updateTime": 1798140308786
+      },
+      "033c4640d287d9f7": {
+        "uuid": "033c4640d287d9f7",
+        "title": "EtherCAT",
+        "schematic_uuid": "73def60d5dd986dc",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798140290125",
+        "updateTime": 1798140290125
+      },
+      "b48d46a13dcfd090": {
+        "uuid": "b48d46a13dcfd090",
+        "title": "EXT-IO",
+        "schematic_uuid": "73def60d5dd986dc",
+        "zIndex": 7,
+        "source": "",
+        "version": "1798140315125",
+        "updateTime": 1798140315125
+      },
+      "59d6cd6bf37aaca8": {
+        "uuid": "59d6cd6bf37aaca8",
+        "title": "MCU",
+        "schematic_uuid": "73def60d5dd986dc",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798140203999",
+        "updateTime": 1798140203999
+      },
+      "46bb62aec76821a8": {
+        "uuid": "46bb62aec76821a8",
+        "title": "POWER",
+        "schematic_uuid": "73def60d5dd986dc",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798140229892",
+        "updateTime": 1798140229892
+      },
+      "9a9bc1b3f38797dc": {
+        "uuid": "9a9bc1b3f38797dc",
+        "title": "USB",
+        "schematic_uuid": "73def60d5dd986dc",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798140296775",
+        "updateTime": 1798140296775
+      }
+    },
+    "pcbs": {
+      "9998d4808fec54c5": {
+        "uuid": "9998d4808fec54c5",
+        "title": "PCB-ECAT-H6E",
+        "board": "35a7ede1607e77f1",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798140462088",
+        "updateTime": 1798140462088
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "6a025733d3884d2e",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
