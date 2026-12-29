@@ -28,6 +28,11 @@
         "uuid": "43e73ff37c963d52",
         "title": "ECAT-H6E-SOM",
         "zIndex": 2
+      },
+      "9b64e12ccea577ea": {
+        "uuid": "9b64e12ccea577ea",
+        "title": "ECAT-H6E-MINI",
+        "zIndex": 3
       }
     },
     "schematics": {
@@ -38,6 +43,14 @@
         "source": "",
         "version": "1798372884672",
         "updateTime": 1798372884672
+      },
+      "da2a15b5be90b6f5": {
+        "uuid": "da2a15b5be90b6f5",
+        "name": "SCH-ECAT-H6E-MINI",
+        "board": "9b64e12ccea577ea",
+        "source": "",
+        "version": "1798525547824",
+        "updateTime": 1798525547824
       },
       "2453bed61b0047cb": {
         "uuid": "2453bed61b0047cb",
@@ -112,6 +125,42 @@
         "version": "1798372874937",
         "updateTime": 1798372874937
       },
+      "8d9de59f0cb72dd7": {
+        "uuid": "8d9de59f0cb72dd7",
+        "title": "DEVICES",
+        "schematic_uuid": "da2a15b5be90b6f5",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798524634068",
+        "updateTime": 1798524634068
+      },
+      "fcbe944f8b0ff8bf": {
+        "uuid": "fcbe944f8b0ff8bf",
+        "title": "ETHERCAT",
+        "schematic_uuid": "da2a15b5be90b6f5",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798524602030",
+        "updateTime": 1798524602030
+      },
+      "ed5c29a2f708fb2b": {
+        "uuid": "ed5c29a2f708fb2b",
+        "title": "POWER",
+        "schematic_uuid": "da2a15b5be90b6f5",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798524601381",
+        "updateTime": 1798524601381
+      },
+      "67e303cc466417d6": {
+        "uuid": "67e303cc466417d6",
+        "title": "SOM",
+        "schematic_uuid": "da2a15b5be90b6f5",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798525547824",
+        "updateTime": 1798525547824
+      },
       "f303d74cf68c0056": {
         "uuid": "f303d74cf68c0056",
         "title": "CONN",
@@ -141,6 +190,15 @@
       }
     },
     "pcbs": {
+      "e593e9a82acdb6b1": {
+        "uuid": "e593e9a82acdb6b1",
+        "title": "PCB-ECAT-H6E-SOM",
+        "board": "43e73ff37c963d52",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798519196731",
+        "updateTime": 1798519196731
+      },
       "9998d4808fec54c5": {
         "uuid": "9998d4808fec54c5",
         "title": "PCB-ECAT-H6E",
@@ -150,14 +208,14 @@
         "version": "1798372860256",
         "updateTime": 1798372860256
       },
-      "e593e9a82acdb6b1": {
-        "uuid": "e593e9a82acdb6b1",
-        "title": "PCB-ECAT-H6E-SOM",
-        "board": "43e73ff37c963d52",
+      "44a80689a5507f68": {
+        "uuid": "44a80689a5507f68",
+        "title": "PCB-ECAT-H6E-MINI",
+        "board": "9b64e12ccea577ea",
         "parent_uuid": "",
         "source": "",
-        "version": "1798519196731",
-        "updateTime": 1798519196731
+        "version": "1798530689130",
+        "updateTime": 1798530689130
       }
     },
     "panels": {},

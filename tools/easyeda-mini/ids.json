@@ -1,0 +1,11 @@
+{
+ "pages": {
+  "SOM": "67e303cc466417d6",
+  "POWER": "ed5c29a2f708fb2b",
+  "ETHERCAT": "fcbe944f8b0ff8bf",
+  "DEVICES": "8d9de59f0cb72dd7"
+ },
+ "sch": "da2a15b5be90b6f5",
+ "board": "9b64e12ccea577ea",
+ "pcb": "44a80689a5507f68"
+}

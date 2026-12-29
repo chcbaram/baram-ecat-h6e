@@ -1,0 +1,13 @@
+{
+ "name": "BARAM-ECAT-H6E",
+ "rev": "R1.0",
+ "title": "BARAM-H6E-SOM 최소 캐리어",
+ "schematic": "SCH-ECAT-H6E-MINI",
+ "board": "ECAT-H6E-MINI",
+ "pcb_name": "PCB-ECAT-H6E-MINI",
+ "pages": ["SOM", "POWER", "ETHERCAT", "DEVICES"],
+ "size": [79.6, 48.5],
+ "layers": 2,
+ "corner": 3,
+ "hole": {"inset": 3, "d": 3.2, "pad": 5.4, "keep": 3.1}
+}
