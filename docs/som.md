@@ -22,6 +22,16 @@ MCU 와 플래시·EEPROM 만 따로 뗀 모듈. 같은 EasyEDA 프로젝트 안
 
 이 표는 [README 의 SoM 절](../README.md#som-baram-h6e-som)에도 있다. 값을 바꾸면 두 곳을 함께 고친다.
 
+## 윗면과 아랫면
+
+왼쪽이 윗면(부품 면), 오른쪽이 아랫면이다. 캐리어에는 뒤집어 꽂으므로 꽂은 뒤에는 아랫면이 보인다.
+
+<img src="images/som-top.png" width="400" alt="BARAM-H6E-SOM 윗면(부품 면) 3D 모습. 위아래에 80핀 커넥터 J1, J2, 가운데에 MCU, 왼쪽에 플래시와 EEPROM, 오른쪽에 크리스털"> <img src="images/som-bottom.png" width="400" alt="BARAM-H6E-SOM 아랫면 3D 모습. 가운데에 로고와 보드 이름, 사양이 인쇄되어 있고, 왼쪽 위에 방향 표시 삼각형, 오른쪽에 JTAG 패드">
+
+EasyEDA 에서 내보낸 3D 모델과 거버로 그렸다. **`gen_images.py` 가 만드는 그림이 아니므로 부품이나 실크를 바꾸면 따로 다시 그린다.**
+
+## 블록도
+
 <a href="images/som-block.svg"><img src="images/som-block.svg" width="900" alt="BARAM-H6E-SOM 블록도. 가운데 HPM6E8Y 와 플래시, EEPROM, 크리스털, 왼쪽 J1 과 오른쪽 J2 를 거쳐 캐리어 보드로 나가는 신호, 아래에 JTAG 패드와 전원 흐름"></a>
 
 ## 결정 [사용자]

@@ -213,6 +213,10 @@ DBG 포트로는 ISP 를 할 수 없습니다. 부트롬이 쓰는 UART 는 UART
 
 MCU 와 플래시, EEPROM 만 따로 뗀 작은 모듈입니다. 커넥터 두 개로 캐리어 보드에 꽂아 씁니다. 설계와 생산 파일까지 끝났고, 아직 제작하지 않았습니다.
 
+왼쪽이 부품이 있는 윗면, 오른쪽이 아랫면입니다. 캐리어에는 뒤집어 꽂으므로 꽂은 뒤에는 아랫면이 보입니다.
+
+<img src="docs/images/som-top.png" width="400" alt="BARAM-H6E-SOM 윗면(부품 면) 3D 모습. 위아래에 80핀 커넥터 J1, J2, 가운데에 MCU, 왼쪽에 플래시와 EEPROM, 오른쪽에 크리스털"> <img src="docs/images/som-bottom.png" width="400" alt="BARAM-H6E-SOM 아랫면 3D 모습. 가운데에 로고와 보드 이름, 사양이 인쇄되어 있고, 왼쪽 위에 방향 표시 삼각형, 오른쪽에 JTAG 패드">
+
 | 항목 | 내용 |
 |---|---|
 | MCU | HPM6E8YIGN1 (RISC-V 듀얼 코어 600 MHz, 내장 플래시 4 MB, BGA196) |
