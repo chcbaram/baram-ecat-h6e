@@ -5,12 +5,16 @@ BARAM-H6E-SOM 을 꽂아 쓰는 작은 보드다. 이름은 MINI 로 정했다 [
 ## 상태 (2026-12-29)
 
 - [x] 배치도 확정 [사용자], 회로도 4장(SOM, POWER, ETHERCAT, DEVICES), 부품 49개, 넷 75개
-- [x] 부품 배치와 실크. 실크는 사용자가 정리했으므로 `pcb/layout.py` 의 글자 자리보다 **보드에 있는 것이 우선**이다
+- [x] 부품 배치와 실크. 실크는 사용자가 정리했으므로 `pcb/layout.py` 의 글자 자리보다 **보드에 있는 것이 우선**이다. CAN 단자의 H, L, G 는 가로 화면에서 바로 읽히는 방향이다 [사용자]
 - [x] EXT-L 에 SPI5 추가 [사용자]
 - [x] 2층 배선과 GND 동박. DRC 0, 끊긴 넷 0(부은 동박 기준), 회로도와 넷 75개 같음
 - [x] 생산 파일: `hardware/production/BARAM-H6E-MINI/`(거버, BOM, CPL). **PCB 를 고치면 다시 뽑는다**
 - [x] JLCPCB 견적: 이코노미 **$95.38** (아래 "생산 파일")
 - [ ] SoM 소비 전류 확인
+
+<a href="images/mini-block.svg"><img src="images/mini-block.svg" width="900" alt="BARAM-H6E-MINI 블록도. 가운데 SoM, 왼쪽에 CAN1 단자와 트랜시버, USB-C, JTAG, 버튼, 오른쪽에 RJ45 두 개와 LED, 위아래에 1×14 확장 헤더, 맨 아래에 전원 흐름"></a>
+
+기본 사양 표는 [README 의 MINI 절](../README.md#캐리어-baram-h6e-mini)에 있다. 값을 바꾸면 함께 고친다. 그림은 `python3 docs/images/gen_images.py` 가 `pages/som.py` 의 핀 표를 읽어 만든다. **핀을 바꾸면 다시 만든다.**
 
 ## 구성
 
@@ -26,6 +30,8 @@ BARAM-H6E-SOM 을 꽂아 쓰는 작은 보드다. 이름은 MINI 로 정했다 [
 ## 확장 헤더
 
 1번이 왼쪽이다. 바텀 실크에는 P 를 뺀 핀 이름을 쓴다.
+
+<a href="images/mini-pinout.svg"><img src="images/mini-pinout.svg" width="1000" alt="BARAM-H6E-MINI R1.0 핀맵. 위에 EXT-R 과 JTAG, 아래에 EXT-L, 왼쪽에 CAN1 단자와 USB-C, 오른쪽에 RJ45 두 개, 가운데에 SoM 자리"></a>
 
 | 핀 | EXT-R (위, CN11) | EXT-L (아래, CN10) |
 | --- | --- | --- |

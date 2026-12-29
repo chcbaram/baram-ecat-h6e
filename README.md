@@ -237,6 +237,31 @@ MCU 와 플래시, EEPROM 만 따로 뗀 작은 모듈입니다. 커넥터 두 �
 - IO 는 **3.3 V 전용**입니다. GPIO 의 핀 기능은 위 [확장 헤더 표](#확장-헤더-ext-l-ext-r)에서 MCU 핀 이름으로 찾을 수 있습니다.
 - 생산 파일은 [`hardware/production/BARAM-H6E-SOM`](hardware/production/BARAM-H6E-SOM) 에 있습니다. 적층은 **JLC06161H-3313** 을 고릅니다. 설계 기준과 남은 확인 항목은 [`docs/som.md`](docs/som.md) 에 있습니다.
 
+## 캐리어: BARAM-H6E-MINI
+
+위 SoM 을 꽂아 쓰는 작은 보드입니다. EtherCAT 2포트, USB, CAN 1채널만 남기고 줄였습니다. 설계와 생산 파일까지 끝났고, 아직 제작하지 않았습니다.
+
+| 항목 | 내용 |
+|---|---|
+| MCU | BARAM-H6E-SOM 을 꽂음 (DF40HC(3.0)-80DS-0.4V(51) 소켓 ×2, 보드 간격 3.0 mm) |
+| EtherCAT | RJ45 ×2 (P0 IN, P1 OUT), 100BASE-TX |
+| CAN-FD | 1채널(MCAN5), TCAN1044V, TVS 와 120 Ω 종단 스위치, 비절연 |
+| USB | USB-C ×1: USB 2.0 High-Speed(USB0), 전원 겸용 |
+| 확장 | 2.54 mm 1×14 헤더 ×2 (신호 22개: SPI ×2, UART ×2, I2C ×1, ADC, PWM). 두 줄 사이 45.72 mm |
+| 디버그 | JTAG 10핀 (UART0 포함) |
+| 버튼·LED | RESET·BOOT 버튼, PWR·RUN·ERR LED |
+| 전원 | USB-C 5 V, 3.3 V DC-DC(TLV62569). 확장 헤더의 5V 는 **출력 전용** |
+| 기판 | 79.6 × 48.5 mm, 2층, 1.6 mm, 부품은 윗면에만. M3 홀 4개 (간격 73.6 × 42.5 mm), SoM 고정용 M2 홀 4개 |
+
+<a href="docs/images/mini-block.svg"><img src="docs/images/mini-block.svg" width="900" alt="BARAM-H6E-MINI 블록도. 가운데 SoM, 왼쪽에 CAN1 단자와 트랜시버, USB-C, JTAG, 버튼, 오른쪽에 RJ45 두 개와 LED, 위아래에 1×14 확장 헤더, 맨 아래에 전원 흐름"></a>
+
+<a href="docs/images/mini-pinout.svg"><img src="docs/images/mini-pinout.svg" width="1000" alt="BARAM-H6E-MINI R1.0 핀맵. 위에 EXT-R 과 JTAG, 아래에 EXT-L, 왼쪽에 CAN1 단자와 USB-C, 오른쪽에 RJ45 두 개, 가운데에 SoM 자리"></a>
+
+- **확장 헤더로 5 V 를 넣지 마세요.** 위 개발보드와 달리 역전류 차단 회로가 없어, USB 를 꽂은 채 넣으면 두 전원이 부딪힙니다.
+- IO 는 **3.3 V 전용**입니다. SPI5 네 핀(EXT-L 7~10번)은 ADC 로도 쓸 수 있습니다. 그 밖의 핀 기능은 위 [확장 헤더 표](#확장-헤더-ext-l-ext-r)에서 MCU 핀 이름으로 찾을 수 있습니다.
+- SoM 은 윗면의 흰 삼각형끼리 같은 구석에 오게 꽂습니다.
+- 생산 파일은 [`hardware/production/BARAM-H6E-MINI`](hardware/production/BARAM-H6E-MINI) 에 있습니다. SoM 소켓의 핀 간격이 0.4 mm 라 표면 처리는 **ENIG** 를 권합니다. 설계 기준은 [`docs/mini.md`](docs/mini.md) 에 있습니다.
+
 ## 생산 파일
 
 [`hardware/production/BARAM-ECAT-H6E`](hardware/production/BARAM-ECAT-H6E) 에 JLCPCB 주문용 거버, BOM, 부품 좌표(CPL)가 있습니다. 부품은 45종 165개입니다.
@@ -249,13 +274,14 @@ MCU 와 플래시, EEPROM 만 따로 뗀 작은 모듈입니다. 커넥터 두 �
 
 | 위치 | 내용 |
 |---|---|
-| [`hardware/BARAM-ECAT-H6E`](hardware/BARAM-ECAT-H6E) | EasyEDA Pro 프로젝트 (회로도 7페이지, PCB). SoM 회로도 3페이지와 PCB 도 같은 프로젝트에 있음 |
+| [`hardware/BARAM-ECAT-H6E`](hardware/BARAM-ECAT-H6E) | EasyEDA Pro 프로젝트 (회로도 7페이지, PCB). SoM(회로도 3페이지)과 MINI(회로도 4페이지)의 PCB 도 같은 프로젝트에 있음 |
 | [`hardware/production`](hardware/production) | 거버, BOM, CPL (보드별 폴더) |
 | [`docs/STATUS.md`](docs/STATUS.md) | 진행 상태, 회로·배선 기준, 남은 확인 항목 |
 | [`docs/som.md`](docs/som.md) | SoM 설계 기준과 상태 |
+| [`docs/mini.md`](docs/mini.md) | MINI 캐리어 설계 기준과 상태 |
 | [`docs/changes.md`](docs/changes.md) | 설계 중 바뀐 결정과 확장 핀 표 원본 |
 | [`docs/ethercat-devboard-handoff-v2.md`](docs/ethercat-devboard-handoff-v2.md) | 처음 요구사항 문서 (바뀐 내용은 `changes.md` 가 우선) |
-| [`tools/easyeda`](tools/easyeda/README.md) | 회로도·PCB 생성, 배선, 검사 스크립트 (SoM 은 [`tools/easyeda-som`](tools/easyeda-som)) |
+| [`tools/easyeda`](tools/easyeda/README.md) | 회로도·PCB 생성, 배선, 검사 스크립트 (SoM 은 [`tools/easyeda-som`](tools/easyeda-som), MINI 는 [`tools/easyeda-mini`](tools/easyeda-mini)) |
 
 그림과 확장 헤더 표는 `python3 docs/images/gen_images.py` 로 다시 만듭니다.
 
