@@ -1,0 +1,13 @@
+{
+ "name": "BARAM-ECAT-H6E",
+ "rev": "R1.0",
+ "title": "HPM6E8Y EtherCAT SoM",
+ "schematic": "SCH-ECAT-H6E-SOM",
+ "board": "ECAT-H6E-SOM",
+ "pcb_name": "PCB-ECAT-H6E-SOM",
+ "pages": ["MCU", "DEVICES", "CONN"],
+ "size": [35, 30],
+ "layers": 6,
+ "corner": 2.4,
+ "hole": {"inset": 2.4, "d": 2.2, "pad": 4.0, "keep": 2.0}
+}

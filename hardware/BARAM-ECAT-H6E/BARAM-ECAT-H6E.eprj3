@@ -23,6 +23,11 @@
         "uuid": "35a7ede1607e77f1",
         "title": "ECAT-H6E",
         "zIndex": 1
+      },
+      "43e73ff37c963d52": {
+        "uuid": "43e73ff37c963d52",
+        "title": "ECAT-H6E-SOM",
+        "zIndex": 2
       }
     },
     "schematics": {
@@ -33,6 +38,14 @@
         "source": "",
         "version": "1798372884672",
         "updateTime": 1798372884672
+      },
+      "2453bed61b0047cb": {
+        "uuid": "2453bed61b0047cb",
+        "name": "SCH-ECAT-H6E-SOM",
+        "board": "43e73ff37c963d52",
+        "source": "",
+        "version": "1798512354149",
+        "updateTime": 1798512354149
       }
     },
     "sheets": {
@@ -98,6 +111,33 @@
         "source": "",
         "version": "1798372874937",
         "updateTime": 1798372874937
+      },
+      "f303d74cf68c0056": {
+        "uuid": "f303d74cf68c0056",
+        "title": "CONN",
+        "schematic_uuid": "2453bed61b0047cb",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798512354149",
+        "updateTime": 1798512354149
+      },
+      "59d6d32fe8f51383": {
+        "uuid": "59d6d32fe8f51383",
+        "title": "DEVICES",
+        "schematic_uuid": "2453bed61b0047cb",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798511298600",
+        "updateTime": 1798511298600
+      },
+      "92acaee698ab9b40": {
+        "uuid": "92acaee698ab9b40",
+        "title": "MCU",
+        "schematic_uuid": "2453bed61b0047cb",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798511297895",
+        "updateTime": 1798511297895
       }
     },
     "pcbs": {
@@ -109,6 +149,15 @@
         "source": "",
         "version": "1798372860256",
         "updateTime": 1798372860256
+      },
+      "e593e9a82acdb6b1": {
+        "uuid": "e593e9a82acdb6b1",
+        "title": "PCB-ECAT-H6E-SOM",
+        "board": "43e73ff37c963d52",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798518455253",
+        "updateTime": 1798518455253
       }
     },
     "panels": {},

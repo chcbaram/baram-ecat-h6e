@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""회로도 생성 코드와 따로 적은 핵심 연결. 볼 번호는 핸드오프 6장(데이터시트에서 옮긴 표), 커넥터 전원 핀은 conn.json 이 아니라 손으로 적었다."""
+POWER={'GND':'U1.A1 U1.P1 U1.N3 U1.E5 U1.K5 U1.F7 U1.G7 U1.H7 U1.J7 U1.F8 U1.G8 U1.E10 U1.K10 U1.A14 U1.P14 U1.H8 U1.N1 U1.P2 U1.J8 '
+ +' '.join(f'{j}.{n}' for j in('J1','J2') for n in(81,82,83,84)),
+ '+3V3':'U1.M1 U1.M2 U1.E6 U1.K6 U1.E7 U1.E8 U1.P4 U1.N4 U1.E9 U10.8 U11.8 J1.40 J1.41 J1.42 J2.37 J2.38 J2.39','+3V3A':'U1.J9 U1.K9 L1.2',
+ 'VDD_SOC':'U1.F6 U1.G6 U1.F9 U1.G9 U1.H9 L2.2'}
+NETS={'XTALI':'U1.K14 X1.1 C30.2','XTALO':'U1.K13 X1.3 C29.2','EE_SCL':'U1.D10 U10.6 R37.2','EE_SDA':'U1.C11 U10.5 R38.2','PHY0_RBIAS':'U1.J4 R15.1','PHY1_RBIAS':'U1.K3 R21.1',
+ 'PHY0_TD_P':'U1.H2 J1.5','PHY0_TD_N':'U1.H1 J1.4','PHY0_RD_P':'U1.J2 J1.2','PHY0_RD_N':'U1.J1 J1.1','PHY1_TD_P':'U1.K2 J2.80','PHY1_TD_N':'U1.K1 J2.79','PHY1_RD_P':'U1.L2 J2.77','PHY1_RD_N':'U1.L1 J2.76',
+ 'USB0_DP':'U1.L14 J2.42','USB0_DN':'U1.L13 J2.43','RSTN':'U1.M3 R1.2 C31.1 J2.11'}
