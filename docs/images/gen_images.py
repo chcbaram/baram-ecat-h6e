@@ -554,7 +554,7 @@ def mini_pinout(ext):
 
     begin(W, H, "BARAM-H6E-MINI R1.0 커넥터 핀맵")
     text(40, 50, "BARAM-H6E-MINI R1.0 — Connector Pinout", 26, "bold")
-    text(40, 78, "보드 윗면, 가로 화면 기준 · 색 칸은 MCU 핀 이름 (보드 바텀 실크는 P 를 뺀 이름: PF13 → F13) · EXT-R, EXT-L 의 탑 실크는 EX-R, EX-L", 15, fill="#555")
+    text(40, 78, "보드 윗면, 가로 화면 기준 · 색 칸은 MCU 핀 이름 (보드 바텀 실크는 P 를 뺀 이름: PF13 → F13)", 15, fill="#555")
     rect(BX, BY, BW, BH, "#1f5fa8", "#143f72", 3 * S, 2)
     for x in (-36.8, 36.8):
         for y in (-21.25, 21.25):
@@ -588,7 +588,7 @@ def mini_pinout(ext):
             if fn:
                 text(x + 4.5, BY - 96 if up else BY + BH + 96, fn, 12.5, "normal", "start" if up else "end", "#333", rotate=-90)
         add(f'<circle cx="{X(SX - 18.7):g}" cy="{Y(y):g}" r="4.5" fill="#fff"/>')
-        text(X(SX - 17.78), Y(20.3 if up else -20.3) + 5, f"EX-{side}", 14, "bold", "start", "#fff")
+        text(X(SX - 17.78), Y(20.3 if up else -20.3) + 5, f"EXT-{side}", 14, "bold", "start", "#fff")
         text(X(SX - 18.9), BY - 60 if up else BY + BH + 48, f"EXT-{side}", 17, "bold", "end")
         text(X(SX - 18.9), BY - 40 if up else BY + BH + 68, "2.54 mm 1×14", 13, "normal", "end", "#555")
 

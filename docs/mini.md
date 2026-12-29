@@ -48,7 +48,7 @@ BARAM-H6E-SOM 을 꽂아 쓰는 작은 보드다. 이름은 MINI 로 정했다 [
 
 ## 확장 헤더
 
-1번이 왼쪽이다. 바텀 실크에는 P 를 뺀 핀 이름을 쓴다. 탑 실크의 이름은 `EX-R`, `EX-L` 이고 [사용자], 바텀 실크와 문서에서는 EXT-R, EXT-L 이다.
+1번이 왼쪽이다. 바텀 실크에는 P 를 뺀 핀 이름을 쓴다. 헤더 이름은 탑과 바텀 실크 모두 EXT-R, EXT-L 이다 [사용자]. 탑은 보드 이름과 떨어지도록 JTAG·CAN·USB 와 같은 크기 1.2 로 했다.
 
 <a href="images/mini-pinout.svg"><img src="images/mini-pinout.svg" width="1000" alt="BARAM-H6E-MINI R1.0 핀맵. 위에 EXT-R 과 JTAG, 아래에 EXT-L, 왼쪽에 유저 버튼, CAN1 단자, 유저 LED, USB-C, 오른쪽에 RJ45 두 개, 가운데에 SoM 자리"></a>
 

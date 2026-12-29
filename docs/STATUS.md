@@ -21,7 +21,7 @@
 - [ ] **다음:** 사용자가 이더넷·USB 페어, DCDC, BGA 팬아웃 검토 (핸드오프 1장 4번)
 - [x] CAN TVS 4개 추가 (2026-12-25): D3~D6 PESD2CAN(C284078, SOT-23, Extended). 회로도·배치·배선·검사 완료
 - [x] UART 분리 (2026-12-25): CH343P → UART14(PB24/PB25), JTAG 7·8번 → UART0 전용, R32 삭제. 회로도·배선·검사 완료
-- [x] 거버·BOM·좌표 파일 출력 (2026-12-27 다시 뽑음): `hardware/production/BARAM-ECAT-H6E/`. 거버를 따로 그려 넷 190개 연결·단락 없음 확인, 부품 구멍 132 + 비아 745, BOM 45종 165개 = 좌표 165개. PTC 1.1 A, 헤더는 수(C22465944) 그대로. **PCB 를 고치면 다시 뽑아야 한다**(README '생산 파일'). README 의 3D 그림도 마찬가지로 따로 다시 그린다: `board-bottom.png` 는 지금 보드(2026-12-29 에 그림), `board-top.png`·`board-3d.png` 는 2026-12-25 그림(그 뒤 바뀐 것은 비아·선·구역뿐)
+- [x] 거버·BOM·좌표 파일 출력 (2026-12-27 다시 뽑음): `hardware/production/BARAM-ECAT-H6E/`. 거버를 따로 그려 넷 190개 연결·단락 없음 확인, 부품 구멍 132 + 비아 745, BOM 45종 165개 = 좌표 165개. PTC 1.1 A, 헤더는 수(C22465944) 그대로. **PCB 를 고치면 다시 뽑아야 한다**(README '생산 파일'). README 의 3D 그림도 마찬가지로 따로 다시 그린다: `board-top.png`·`board-bottom.png` 는 지금 보드(2026-12-29 에 그림), `board-3d.png` 는 2026-12-25 그림(그 뒤 바뀐 것은 비아·선·구역뿐)
 - [x] 저장소 공개, 루트 `README.md` 초안 (2026-12-25): 개요, 3D 그림, 블록도, 커넥터 핀맵. 핀맵·블록도·확장 헤더 표는 `docs/images/gen_images.py` 로 만든다(핀은 `docs/changes.md` 표를 읽음). 3D 그림은 EasyEDA 3D 미리보기 캡처라 PCB 가 바뀌면 다시 찍는다. 라이선스는 MIT(`LICENSE`, 사용자 결정)
 
 - [x] baram-pcb-kit(ddc0b8f) 기준으로 다시 검토하고 추천안 적용 (2026-12-27, 사용자 승인): +3V3 비아 3개, U2·U3 입력 선, VDD_SOC 구역, 물리 적층, 표제란 Version. 거버도 다시 뽑음. 아래 "kit 기준 재검토"

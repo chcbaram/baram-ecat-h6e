@@ -280,7 +280,6 @@ SoM 을 뺀 보드의 윗면과 아랫면입니다. 확장 헤더와 JTAG 의 �
 
 - **확장 헤더로 5 V 를 넣지 마세요.** 위 개발보드와 달리 역전류 차단 회로가 없어, USB 를 꽂은 채 넣으면 두 전원이 부딪힙니다.
 - IO 는 **3.3 V 전용**입니다. SPI5 네 핀(EXT-L 7~10번)은 ADC 로도 쓸 수 있습니다. 그 밖의 핀 기능은 위 [확장 헤더 표](#확장-헤더-ext-l-ext-r)에서 MCU 핀 이름으로 찾을 수 있습니다.
-- 윗면 실크의 `EX-R`, `EX-L` 은 여기와 아랫면 실크의 EXT-R, EXT-L 입니다.
 - SoM 은 윗면의 흰 삼각형끼리 같은 구석에 오게 꽂습니다.
 - 생산 파일은 [`hardware/production/BARAM-H6E-MINI`](hardware/production/BARAM-H6E-MINI) 에 있습니다. SoM 소켓의 핀 간격이 0.4 mm 라 표면 처리는 **ENIG** 를 권합니다. 설계 기준은 [`docs/mini.md`](docs/mini.md) 에 있습니다.
 
