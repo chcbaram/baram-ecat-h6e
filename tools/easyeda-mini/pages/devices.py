@@ -41,3 +41,11 @@ for x,net,k,rr,ld in((780,'+3V3',LEDG,'R9','LED1'),(920,'LED_RUN',LEDG,'R42','LE
     else: pg.stub((x,y+20),net,'R',30)
 # ---- 확장 헤더의 I2C5 풀업
 pg.text(1250,T,'I2C5',20); pg.up(R4K7,'R40',1270,y-20,'EXT_L02','+3V3',l=30); pg.up(R4K7,'R41',1420,y-20,'EXT_L03','+3V3',l=30)
+# ---- 유저 버튼과 유저 LED (통합 보드와 같은 회로와 번호. 풀업은 SoM 에 없어 여기에 둔다) [사용자]
+y,g=190,80; T=y+110
+pg.text(80,T,'USER',20)
+s=pg.comp('C139797','SW9',150,y-5); r=pg.V(R10K,'R46',230,y+40); pg.pwr('+3V3',230,y+60); pg.wire((230,y+60),r('1')); pg.wire(r.o,(230,y))
+pg.wire(s('2'),(230,y)); pg.stub((230,y),'BTN_USER','R',30); pg.wire(s('3'),(120,g)); pg.gnd(120,g); pg.nc(s,1,4)
+pg.text(410,T,'USER LED',20)
+for x,net,rr,ld in((430,'LED_USER0','R44','LED4'),(570,'LED_USER1','R45','LED5')):
+    r=pg.V(R1K,rr,x,y+20); d=pg.V(LEDG,ld,x,y-40,a='2'); pg.wire(r.o,d('A')); pg.wire(d('K'),(x,g)); pg.gnd(x,g); pg.stub((x,y+20),net,'R',30)

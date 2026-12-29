@@ -675,8 +675,8 @@ def mini_block():
     E, U, N, G, A = ("#7a4fc9", "#f8f5fd"), ("#2e9e5b", "#f3fbf6"), ("#c9741a", "#fef8f1"), ("#777", "#f7f7f7"), ("#0f8a8a", "#f1fafa")
     bh, step = 58, 82
     left = [(("CAN1 나사 단자", "H · L · G"), ("TCAN1044V", "TVS · 120 Ω 스위치"), "MCAN5", N, True), (("USB-C", "USB 2.0 High-Speed"), ("USBLC6-2", "ESD 보호"), "USB0", U, True),
-            (("JTAG 10핀", "디버그 + UART"), None, "JTAG · UART0", U, True), (("버튼", "RESET · BOOT"), None, "RSTN · BOOT", G, False)]
-    right = [(("RJ45 P0 IN", "EtherCAT 입력"), "PHY0", E, True), (("RJ45 P1 OUT", "EtherCAT 출력"), "PHY1", E, True), (("LED", "RUN 녹색 · ERR 빨강"), "ESC", G, False)]
+            (("JTAG 10핀", "디버그 + UART"), None, "JTAG · UART0", U, True), (("버튼", "RESET · BOOT · BTN"), None, "RSTN · BOOT · PA09", G, False)]
+    right = [(("RJ45 P0 IN", "EtherCAT 입력"), "PHY0", E, True), (("RJ45 P1 OUT", "EtherCAT 출력"), "PHY1", E, True), (("LED", "RUN · ERR · U0 · U1"), "ESC · PD30 · PD31", G, False)]
     for k, (a, b, port, col, both) in enumerate(left):
         y = MY + 22 + k * step
         c = y + bh / 2

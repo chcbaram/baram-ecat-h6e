@@ -241,6 +241,18 @@ MCU 와 플래시, EEPROM 만 따로 뗀 작은 모듈입니다. 커넥터 두 �
 
 위 SoM 을 꽂아 쓰는 작은 보드입니다. EtherCAT 2포트, USB, CAN 1채널만 남기고 줄였습니다. 설계와 생산 파일까지 끝났고, 아직 제작하지 않았습니다.
 
+<img src="docs/images/mini-som-3d.png" width="760" alt="BARAM-H6E-MINI 에 BARAM-H6E-SOM 을 꽂은 3D 모습. 왼쪽 CAN 나사 단자와 USB-C, 가운데 SoM, 오른쪽 RJ45 두 개, 위아래 1×14 확장 헤더">
+
+SoM 은 부품 면이 아래로 가게 뒤집어 꽂습니다. 아래는 꽂기 전에 SoM 을 세워 본 모습입니다. 두 그림 모두 3D 모델로 그린 것이고, SoM 을 고정하는 M2 서포트와 나사는 빠져 있습니다.
+
+<img src="docs/images/mini-som-open.png" width="760" alt="SoM 을 꽂기 전 3D 모습. SoM 을 덮개처럼 세워 부품 면의 MCU 와 커넥터 J1, J2 가 보이고, 아래 MINI 에 짝이 되는 소켓 두 개가 있음">
+
+SoM 을 뺀 보드의 윗면과 아랫면입니다. 확장 헤더와 JTAG 의 핀 이름은 아랫면에 있습니다.
+
+<img src="docs/images/mini-top.png" width="760" alt="BARAM-H6E-MINI 윗면 3D 모습. 왼쪽 위에 BTN 버튼, 그 아래로 CAN, U0·U1 LED, USB-C, 가운데 SoM 소켓 J1, J2, 오른쪽 RJ45 두 개, 오른쪽 아래에 RESET·BOOT 버튼과 PWR·RUN·ERR LED">
+
+<img src="docs/images/mini-bottom.png" width="760" alt="BARAM-H6E-MINI 아랫면 3D 모습. 위아래 확장 헤더와 JTAG 의 핀 이름이 인쇄되어 있고 부품은 없음">
+
 | 항목 | 내용 |
 |---|---|
 | MCU | BARAM-H6E-SOM 을 꽂음 (DF40HC(3.0)-80DS-0.4V(51) 소켓 ×2, 보드 간격 3.0 mm) |
@@ -249,7 +261,8 @@ MCU 와 플래시, EEPROM 만 따로 뗀 작은 모듈입니다. 커넥터 두 �
 | USB | USB-C ×1: USB 2.0 High-Speed(USB0), 전원 겸용 |
 | 확장 | 2.54 mm 1×14 헤더 ×2 (신호 22개: SPI ×2, UART ×2, I2C ×1, ADC, PWM). 두 줄 사이 45.72 mm |
 | 디버그 | JTAG 10핀 (UART0 포함) |
-| 버튼·LED | RESET·BOOT 버튼, PWR·RUN·ERR LED |
+| 버튼 | RESET, BOOT, 사용자 버튼 BTN(PA09, 누르면 LOW) |
+| LED | PWR, RUN, ERR, 사용자 LED U0(PD30)·U1(PD31) (녹색, HIGH 에서 켜짐) |
 | 전원 | USB-C 5 V, 3.3 V DC-DC(TLV62569). 확장 헤더의 5V 는 **출력 전용** |
 | 기판 | 79.6 × 48.5 mm, 2층, 1.6 mm, 부품은 윗면에만. M3 홀 4개 (간격 73.6 × 42.5 mm), SoM 고정용 M2 홀 4개 |
 
@@ -259,6 +272,7 @@ MCU 와 플래시, EEPROM 만 따로 뗀 작은 모듈입니다. 커넥터 두 �
 
 - **확장 헤더로 5 V 를 넣지 마세요.** 위 개발보드와 달리 역전류 차단 회로가 없어, USB 를 꽂은 채 넣으면 두 전원이 부딪힙니다.
 - IO 는 **3.3 V 전용**입니다. SPI5 네 핀(EXT-L 7~10번)은 ADC 로도 쓸 수 있습니다. 그 밖의 핀 기능은 위 [확장 헤더 표](#확장-헤더-ext-l-ext-r)에서 MCU 핀 이름으로 찾을 수 있습니다.
+- 윗면 실크의 `EX-R`, `EX-L` 은 여기와 아랫면 실크의 EXT-R, EXT-L 입니다.
 - SoM 은 윗면의 흰 삼각형끼리 같은 구석에 오게 꽂습니다.
 - 생산 파일은 [`hardware/production/BARAM-H6E-MINI`](hardware/production/BARAM-H6E-MINI) 에 있습니다. SoM 소켓의 핀 간격이 0.4 mm 라 표면 처리는 **ENIG** 를 권합니다. 설계 기준은 [`docs/mini.md`](docs/mini.md) 에 있습니다.
 

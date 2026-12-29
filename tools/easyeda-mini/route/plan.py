@@ -69,4 +69,19 @@ CHECKS=[under,void]
 GUARD=[('CAN1_H',{'CN4'},{'U6','R33'},{'D3'}),('CAN1_L',{'CN4'},{'U6','SW3'},{'D3'})]
 SUPPLY={'+3V3':(['L3.2'],1.0),'+5V':(['F1.2'],1.1),'USB0_VBUS':(['USB1.A4B9','USB1.B4A9'],1.1)}
 LOAD={'+3V3':{'J1':.35,'J2':.45,'CN11':.1,'CN10':.1},'+5V':{'U4':.6,'CN11':.25,'CN10':.25},'USB0_VBUS':{'F1':1.1}}   # SoM 전류는 아직 재지 않은 어림값
+NEW=('SW9','R46','R44','R45','LED4','LED5')                 # 배선이 끝난 뒤에 넣은 유저 버튼과 유저 LED
+def added(R):
+    """route/add.py 가 자동 배선 전에 부르는 손배선. R 은 지금 보드의 배선이다. 버튼 신호는 소켓 안쪽 통로(3.3 V 선과 GND 비아 사이 0.474)의 가운데로 J1-72 에 들어간다"""
+    for v in R['vias']:                                    # J1-72 앞을 막는 BOOT_MODE0 비아와 그 윗면 선을 0.08 내린다
+        if v[0]=='BOOT_MODE0' and math.hypot(v[1]-1.3,v[2]-12.8)<.01: v[2]=12.72
+    for s in R['segs']:
+        if s[0]=='BOOT_MODE0' and max(abs(s[2]-1.3)+abs(s[3]-12.8),0)<.01 and s[1]==1: s[3]=s[5]=12.72; s[4]=2.22
+        elif s[0]=='BOOT_MODE0' and s[1]==1 and abs(s[2]-2.3)+abs(s[3]-12.8)<.01: s[2],s[3]=2.22,12.72
+        elif s[0]=='BOOT_MODE0' and s[1]==2 and abs(s[4]-1.3)+abs(s[5]-12.8)<.01: s[5]=12.72
+    n=len(segs); m=len(vias); a,b=N['SW9.2'],N['R46.2']; q=N['J1.72']
+    path('BTN_USER',.15,'SW9.2',(-24.2,a.y),(-24.2,19.5),(-21.6,16.9)); path('BTN_USER',.15,'R46.2',(b.x,19.76),(-24.2,19.76))
+    path('BTN_USER',.15,(-21.6,16.9),(-16.077,16.9),(-10.72,11.543),l=2); path('BTN_USER',.15,(-10.72,11.543),(-10.5,11.763),(-.337,11.763),(q.x,round(12.1+q.x,4)),'J1.72')
+    via('BTN_USER',(-21.6,16.9),(-10.72,11.543),big=False)
+    for a,x in(('LED4.1',-24.72),('LED5.1',-24.72),('SW9.3',-30.17)): path('GND',.4,a,(x,N[a].y)); via('GND',(x,N[a].y),big=False)   # 부품 실크 바깥, 이름 앞
+    o=segs[n:],vias[m:]; del segs[n:],vias[m:]; return o,{'BTN_USER','GND'}
 if __name__=='__main__': json.dump(dict(segs=segs,vias=vias),open(rt.B+'manual.json','w'))

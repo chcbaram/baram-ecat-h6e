@@ -8,7 +8,7 @@ from rt import W2,H2
 sys.argv=['x',rt.B+'routes.json']; import check as C
 R=C.R; P=plan.P; Z=dict(plan.ZONES)
 sys.path.insert(0,os.path.dirname(H[:-1])+'/pcb'); import place
-SILK=[place.tbb(t) for t in place.txt]+([place.LB] if place.LB else [])   # 글자와 로고 위에는 찍지 않는다
+SILK=[place.tbb(t) for t in place.txt]+([place.LB] if place.LB else [])+[place.geom(r)[0] for r in plan.NEW]   # 글자와 로고, 나중에 넣은 부품의 실크 위에는 찍지 않는다
 import numpy as np
 from scipy import ndimage as ni
 # 스티칭 비아를 둘 수 있는 자리를 0.1 mm 격자 지도로 만든다(비아 0.3/0.45: 2층 견적의 기본 옵션). 2층용: 전원 영역은 없다
@@ -31,15 +31,21 @@ for p in P:
 def avoid(v): m=1.4 if v[0]=='GND' else .45+h+v[3]/2+.03; w=near(v[1],v[2],v[1],v[2],m); OK[w]&=np.hypot(GX[w]-v[1],GY[w]-v[2])>=m
 for v in R['vias']: avoid(v)
 for a,b,q in plan.PEGS: OK&=np.hypot(GX-a,GY-b)>=q+h+.5
+if KEEP:   # 나중에 더하는 비아는 모든 부품의 실크 바깥에만 둔다(있던 비아는 아래 hit 로 따로 본다)
+    for b in(place.geom(k)[0] for k in place.pos): w=near(*b,r); OK[w]&=~((GX[w]>b[0]-r)&(GX[w]<b[2]+r)&(GY[w]>b[1]-r)&(GY[w]<b[3]+r))
 out=[]; add=[]; nx,ny=int((2*W2-2)/STEP),int((2*H2-2)/STEP)
 def put(L,i): v=['GND',round(float(GX.flat[i]),2),round(float(GY.flat[i]),2),.3,.45]; L.append(v); avoid(v); return v[1:3]
 if KEEP:
     own=[(v[1],v[2]) for v in R['vias']]; lost=[]
+    def hit(x,y):   # 있던 비아는 격자가 아니라 실제 거리로 본다: 글자·새 부품 실크에 닿거나 다른 넷과 0.152 보다 가까우면 뺀다
+        c=(x,y); g=r+.152-1e-3
+        if any(math.hypot(max(a-x,x-c_,0),max(b-y,y-d,0))<r for a,b,c_,d in SILK): return True
+        if any(s_[0]!='GND' and C.sd(c,(s_[2],s_[3]),(s_[4],s_[5]))-s_[6]/2<g for s_ in R['segs']) or any(math.hypot(v[1]-x,v[2]-y)<(v[4]/2+g if v[0]!='GND' else .75-1e-3) for v in R['vias']): return True
+        return any(p.ref!='MH' and p.net!='GND' and C.padd(p,c,c)<g for p in P)
     for v in json.load(open(rt.B+'route_applied.json'))['vias']:
         x,y=round(rt.X(v[2]),3),round(rt.Y(v[3]),3)
         if v[0]!='GND' or any(math.hypot(a-x,b-y)<.01 for a,b in own) or round(v[4]*.0254,2)!=.45: continue
-        i=int(round((y+B2)/Q)),int(round((x+A2)/Q))
-        if OK[i]: out.append(['GND',x,y,.3,.45]); avoid(out[-1])
+        if not hit(x,y): out.append(['GND',x,y,.3,.45]); avoid(out[-1])
         else: lost.append((x,y))
     print('그대로 둔 스티칭 비아',len(out),'뺀 것',lost)
 for j in range(0 if KEEP else ny+1):
