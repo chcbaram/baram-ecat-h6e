@@ -1,0 +1,1083 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1170" width="1480" height="1170" role="img" aria-labelledby="t"><title id="t">BARAM-H6E-SOM R1.0 커넥터 핀맵</title>
+<rect x="0" y="0" width="1480" height="1170" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="40" y="50" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#222">BARAM-H6E-SOM R1.0 — Connector Pinout</text>
+<text x="40" y="78" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#555">색 칸은 MCU 핀 이름, 바깥 글자는 회로도의 신호 이름 · J1, J2 는 부품 면에서 본 커넥터를 시계 방향으로 90도 돌린 모양</text>
+<text x="272" y="124" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#222">J1</text>
+<text x="272" y="144" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#555">DF40C-80DP-0.4V(51)</text>
+<rect x="249" y="156" width="46" height="929" rx="5" fill="#2b2b2b" stroke="none" stroke-width="1"/>
+<rect x="265" y="166" width="14" height="909" rx="3" fill="#4a4a4a" stroke="none" stroke-width="1"/>
+<rect x="243" y="168" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="162" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="214" y="164" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="176" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">1</text>
+<text x="176.5" y="176.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA20</text>
+<text x="132" y="176.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">PHY0_RD_N</text>
+<rect x="287" y="168" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="162" width="100" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="308" y="164" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="176" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">80</text>
+<text x="367.5" y="176.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA04</text>
+<text x="412" y="176.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">JTAG_TDO</text>
+<rect x="243" y="191" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="185" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="214" y="187" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="199" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">2</text>
+<text x="176.5" y="199.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA21</text>
+<text x="132" y="199.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">PHY0_RD_P</text>
+<rect x="287" y="191" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="185" width="100" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="308" y="187" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="199" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">79</text>
+<text x="367.5" y="199.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA05</text>
+<text x="412" y="199.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">JTAG_TDI</text>
+<rect x="243" y="214" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="208" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="214" y="210" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="222" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">3</text>
+<text x="176.5" y="222.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="287" y="214" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="208" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="308" y="210" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="222" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">78</text>
+<text x="367.5" y="222.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="243" y="237" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="231" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="214" y="233" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="245" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">4</text>
+<text x="176.5" y="245.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA22</text>
+<text x="132" y="245.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">PHY0_TD_N</text>
+<rect x="287" y="237" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="231" width="100" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="308" y="233" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="245" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">77</text>
+<text x="367.5" y="245.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA06</text>
+<text x="412" y="245.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">JTAG_TCK</text>
+<rect x="243" y="260" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="254" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="214" y="256" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="268" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">5</text>
+<text x="176.5" y="268.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA23</text>
+<text x="132" y="268.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">PHY0_TD_P</text>
+<rect x="287" y="260" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="254" width="100" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="308" y="256" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="268" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">76</text>
+<text x="367.5" y="268.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA02</text>
+<text x="412" y="268.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">BOOT_MODE0</text>
+<rect x="243" y="283" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="277" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="214" y="279" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="291" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">6</text>
+<text x="176.5" y="291.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="287" y="283" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="277" width="100" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="308" y="279" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="291" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">75</text>
+<text x="367.5" y="291.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA03</text>
+<text x="412" y="291.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">BOOT_MODE1</text>
+<rect x="243" y="306" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="300" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="302" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="314" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">7</text>
+<text x="176.5" y="314.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB01</text>
+<text x="132" y="314.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R01</text>
+<rect x="287" y="306" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="300" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="308" y="302" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="314" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">74</text>
+<text x="367.5" y="314.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="243" y="329" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="323" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="325" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="337" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">8</text>
+<text x="176.5" y="337.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB06</text>
+<text x="132" y="337.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R09</text>
+<rect x="287" y="329" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="323" width="100" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="308" y="325" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="337" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">73</text>
+<text x="367.5" y="337.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA07</text>
+<text x="412" y="337.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">JTAG_TMS</text>
+<rect x="243" y="352" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="346" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="348" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="360" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">9</text>
+<text x="176.5" y="360.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB00</text>
+<text x="132" y="360.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R00</text>
+<rect x="287" y="352" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="346" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="308" y="348" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="360" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">72</text>
+<text x="367.5" y="360.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA09</text>
+<text x="412" y="360.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">BTN_USER</text>
+<rect x="243" y="375" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="369" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="371" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="383" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">10</text>
+<text x="176.5" y="383.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB04</text>
+<text x="132" y="383.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R04</text>
+<rect x="287" y="375" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="369" width="100" height="20" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="308" y="371" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="383" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2e9e5b">71</text>
+<text x="367.5" y="383.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB25</text>
+<text x="412" y="383.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">UART14_RX</text>
+<rect x="243" y="398" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="392" width="100" height="20" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="214" y="394" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="406" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2e9e5b">11</text>
+<text x="176.5" y="406.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB24</text>
+<text x="132" y="406.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">UART14_TX</text>
+<rect x="287" y="398" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="392" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="394" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="406" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">70</text>
+<text x="367.5" y="406.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB03</text>
+<text x="412" y="406.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R03</text>
+<rect x="243" y="421" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="415" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="417" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="429" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">12</text>
+<text x="176.5" y="429.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB02</text>
+<text x="132" y="429.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R02</text>
+<rect x="287" y="421" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="415" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="308" y="417" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="429" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">69</text>
+<text x="367.5" y="429.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="243" y="444" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="438" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="214" y="440" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="452" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">13</text>
+<text x="176.5" y="452.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="287" y="444" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="438" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="440" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="452" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">68</text>
+<text x="367.5" y="452.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB07</text>
+<text x="412" y="452.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R08</text>
+<rect x="243" y="467" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="461" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="463" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="475" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">14</text>
+<text x="176.5" y="475.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB05</text>
+<text x="132" y="475.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R05</text>
+<rect x="287" y="467" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="461" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="463" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="475" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">67</text>
+<text x="367.5" y="475.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC02</text>
+<text x="412" y="475.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R15</text>
+<rect x="243" y="490" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="484" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="486" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="498" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">15</text>
+<text x="176.5" y="498.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC00</text>
+<text x="132" y="498.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R11</text>
+<rect x="287" y="490" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="484" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="486" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="498" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">66</text>
+<text x="367.5" y="498.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC10</text>
+<text x="412" y="498.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R13</text>
+<rect x="243" y="513" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="507" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="509" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="521" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">16</text>
+<text x="176.5" y="521.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB09</text>
+<text x="132" y="521.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R06</text>
+<rect x="287" y="513" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="507" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="509" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="521" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">65</text>
+<text x="367.5" y="521.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PB08</text>
+<text x="412" y="521.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R07</text>
+<rect x="243" y="536" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="530" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="532" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="544" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">17</text>
+<text x="176.5" y="544.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC03</text>
+<text x="132" y="544.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R14</text>
+<rect x="287" y="536" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="530" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="308" y="532" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="544" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">64</text>
+<text x="367.5" y="544.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="243" y="559" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="553" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="555" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="567" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">18</text>
+<text x="176.5" y="567.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC15</text>
+<text x="132" y="567.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R24</text>
+<rect x="287" y="559" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="553" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="555" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="567" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">63</text>
+<text x="367.5" y="567.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC12</text>
+<text x="412" y="567.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R17</text>
+<rect x="243" y="582" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="576" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="578" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="590" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">19</text>
+<text x="176.5" y="590.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC09</text>
+<text x="132" y="590.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R21</text>
+<rect x="287" y="582" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="576" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="578" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="590" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">62</text>
+<text x="367.5" y="590.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC11</text>
+<text x="412" y="590.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R12</text>
+<rect x="243" y="605" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="599" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="601" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="613" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">20</text>
+<text x="176.5" y="613.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC01</text>
+<text x="132" y="613.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R10</text>
+<rect x="287" y="605" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="599" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="308" y="601" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="613" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">61</text>
+<text x="367.5" y="613.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD06</text>
+<text x="412" y="613.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">ID2</text>
+<rect x="243" y="628" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="622" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="214" y="624" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="636" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">21</text>
+<text x="176.5" y="636.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="287" y="628" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="622" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="308" y="624" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="636" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">60</text>
+<text x="367.5" y="636.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD16</text>
+<text x="412" y="636.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CAN2_TX</text>
+<rect x="243" y="651" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="645" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="647" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="659" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">22</text>
+<text x="176.5" y="659.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC14</text>
+<text x="132" y="659.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R25</text>
+<rect x="287" y="651" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="645" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="308" y="647" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="659" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">59</text>
+<text x="367.5" y="659.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="243" y="674" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="668" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="670" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="682" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">23</text>
+<text x="176.5" y="682.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC04</text>
+<text x="132" y="682.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R19</text>
+<rect x="287" y="674" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="668" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="670" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="682" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">58</text>
+<text x="367.5" y="682.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC13</text>
+<text x="412" y="682.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R16</text>
+<rect x="243" y="697" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="691" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="693" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="705" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">24</text>
+<text x="176.5" y="705.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC05</text>
+<text x="132" y="705.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R18</text>
+<rect x="287" y="697" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="691" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="308" y="693" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="705" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">57</text>
+<text x="367.5" y="705.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD08</text>
+<text x="412" y="705.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CFG0</text>
+<rect x="243" y="720" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="714" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="716" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="728" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">25</text>
+<text x="176.5" y="728.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC16</text>
+<text x="132" y="728.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R29</text>
+<rect x="287" y="720" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="714" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="308" y="716" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="728" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">56</text>
+<text x="367.5" y="728.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD09</text>
+<text x="412" y="728.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CFG1</text>
+<rect x="243" y="743" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="737" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="739" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="751" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">26</text>
+<text x="176.5" y="751.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC06</text>
+<text x="132" y="751.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R23</text>
+<rect x="287" y="743" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="737" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="739" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="751" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">55</text>
+<text x="367.5" y="751.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC22</text>
+<text x="412" y="751.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R33</text>
+<rect x="243" y="766" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="760" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="762" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="774" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">27</text>
+<text x="176.5" y="774.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC07</text>
+<text x="132" y="774.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R22</text>
+<rect x="287" y="766" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="760" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="308" y="762" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="774" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">54</text>
+<text x="367.5" y="774.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="243" y="789" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="783" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="214" y="785" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="797" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">28</text>
+<text x="176.5" y="797.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD11</text>
+<text x="132" y="797.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">CFG3</text>
+<rect x="287" y="789" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="783" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="785" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="797" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">53</text>
+<text x="367.5" y="797.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC21</text>
+<text x="412" y="797.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R30</text>
+<rect x="243" y="812" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="806" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="214" y="808" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="820" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">29</text>
+<text x="176.5" y="820.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="287" y="812" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="806" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="308" y="808" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="820" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">52</text>
+<text x="367.5" y="820.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC19</text>
+<text x="412" y="820.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_R26</text>
+<rect x="243" y="835" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="829" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="831" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="843" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">30</text>
+<text x="176.5" y="843.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC08</text>
+<text x="132" y="843.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R20</text>
+<rect x="287" y="835" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="829" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="308" y="831" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="843" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">51</text>
+<text x="367.5" y="843.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC31</text>
+<text x="412" y="843.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CAN3_TX</text>
+<rect x="243" y="858" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="852" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="854" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="866" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">31</text>
+<text x="176.5" y="866.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC20</text>
+<text x="132" y="866.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R31</text>
+<rect x="287" y="858" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="852" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="308" y="854" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="866" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">50</text>
+<text x="367.5" y="866.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC25</text>
+<text x="412" y="866.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CAN4_RX</text>
+<rect x="243" y="881" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="875" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="877" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="889" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">32</text>
+<text x="176.5" y="889.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC18</text>
+<text x="132" y="889.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R27</text>
+<rect x="287" y="881" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="875" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="308" y="877" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="889" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">49</text>
+<text x="367.5" y="889.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="243" y="904" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="898" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="214" y="900" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="912" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">33</text>
+<text x="176.5" y="912.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD04</text>
+<text x="132" y="912.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">ID0</text>
+<rect x="287" y="904" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="898" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="308" y="900" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="912" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">48</text>
+<text x="367.5" y="912.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC29</text>
+<text x="412" y="912.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CAN3_STB</text>
+<rect x="243" y="927" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="921" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="923" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="935" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">34</text>
+<text x="176.5" y="935.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC17</text>
+<text x="132" y="935.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R28</text>
+<rect x="287" y="927" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="921" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="308" y="923" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="935" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">47</text>
+<text x="367.5" y="935.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC26</text>
+<text x="412" y="935.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CAN4_STB</text>
+<rect x="243" y="950" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="944" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="214" y="946" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="958" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">35</text>
+<text x="176.5" y="958.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD05</text>
+<text x="132" y="958.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">ID1</text>
+<rect x="287" y="950" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="944" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="308" y="946" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="958" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">46</text>
+<text x="367.5" y="958.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC24</text>
+<text x="412" y="958.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CAN4_TX</text>
+<rect x="243" y="973" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="967" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="214" y="969" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="981" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">36</text>
+<text x="176.5" y="981.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="287" y="973" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="967" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="308" y="969" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="981" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">45</text>
+<text x="367.5" y="981.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="243" y="996" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="990" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="214" y="992" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="1004" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">37</text>
+<text x="176.5" y="1004.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC23</text>
+<text x="132" y="1004.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_R32</text>
+<rect x="287" y="996" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="990" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="308" y="992" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="1004" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">44</text>
+<text x="367.5" y="1004.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD10</text>
+<text x="412" y="1004.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CFG2</text>
+<rect x="243" y="1019" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="1013" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="214" y="1015" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="1027" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">38</text>
+<text x="176.5" y="1027.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD07</text>
+<text x="132" y="1027.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">ID3</text>
+<rect x="287" y="1019" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="1013" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="308" y="1015" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="1027" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">43</text>
+<text x="367.5" y="1027.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD17</text>
+<text x="412" y="1027.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CAN2_RX</text>
+<rect x="243" y="1042" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="1036" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="214" y="1038" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="1050" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">39</text>
+<text x="176.5" y="1050.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PC30</text>
+<text x="132" y="1050.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">CAN3_RX</text>
+<rect x="287" y="1042" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="1036" width="100" height="20" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="308" y="1038" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="1050" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#d64545">42</text>
+<text x="367.5" y="1050.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">3V3</text>
+<rect x="243" y="1065" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="139" y="1059" width="100" height="20" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="214" y="1061" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="225" y="1073" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#d64545">40</text>
+<text x="176.5" y="1073.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">3V3</text>
+<rect x="287" y="1065" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="305" y="1059" width="100" height="20" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="308" y="1061" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="319" y="1073" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#d64545">41</text>
+<text x="367.5" y="1073.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">3V3</text>
+<text x="1208" y="124" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#222">J2</text>
+<text x="1208" y="144" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#555">DF40C-80DP-0.4V(51)</text>
+<rect x="1185" y="156" width="46" height="929" rx="5" fill="#2b2b2b" stroke="none" stroke-width="1"/>
+<rect x="1201" y="166" width="14" height="909" rx="3" fill="#4a4a4a" stroke="none" stroke-width="1"/>
+<rect x="1179" y="168" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="162" width="100" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="1150" y="164" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="176" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">1</text>
+<text x="1112.5" y="176.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">WKUP</text>
+<rect x="1223" y="168" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="162" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1244" y="164" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="176" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">80</text>
+<text x="1303.5" y="176.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA19</text>
+<text x="1348" y="176.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">PHY1_TD_P</text>
+<rect x="1179" y="191" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="185" width="100" height="20" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="187" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="199" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2e9e5b">2</text>
+<text x="1112.5" y="199.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA01</text>
+<text x="1068" y="199.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">DBG_RX</text>
+<rect x="1223" y="191" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="185" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1244" y="187" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="199" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">79</text>
+<text x="1303.5" y="199.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA18</text>
+<text x="1348" y="199.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">PHY1_TD_N</text>
+<rect x="1179" y="214" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="208" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="210" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="222" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">3</text>
+<text x="1112.5" y="222.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1223" y="214" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="208" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1244" y="210" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="222" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">78</text>
+<text x="1303.5" y="222.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1179" y="237" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="231" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1150" y="233" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="245" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">4</text>
+<text x="1112.5" y="245.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA26</text>
+<text x="1068" y="245.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">PHY1_LED0</text>
+<rect x="1223" y="237" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="231" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1244" y="233" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="245" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">77</text>
+<text x="1303.5" y="245.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA17</text>
+<text x="1348" y="245.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">PHY1_RD_P</text>
+<rect x="1179" y="260" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="254" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1150" y="256" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="268" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">5</text>
+<text x="1112.5" y="268.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA30</text>
+<text x="1068" y="268.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">MDIO</text>
+<rect x="1223" y="260" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="254" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1244" y="256" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="268" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">76</text>
+<text x="1303.5" y="268.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA16</text>
+<text x="1348" y="268.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">PHY1_RD_N</text>
+<rect x="1179" y="283" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="277" width="100" height="20" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="279" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="291" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2e9e5b">6</text>
+<text x="1112.5" y="291.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA00</text>
+<text x="1068" y="291.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">DBG_TX</text>
+<rect x="1223" y="283" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="277" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1244" y="279" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="291" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">75</text>
+<text x="1303.5" y="291.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1179" y="306" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="300" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="302" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="314" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">7</text>
+<text x="1112.5" y="314.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1223" y="306" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="300" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1244" y="302" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="314" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">74</text>
+<text x="1303.5" y="314.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF30</text>
+<text x="1348" y="314.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L01</text>
+<rect x="1179" y="329" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="323" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1150" y="325" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="337" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">8</text>
+<text x="1112.5" y="337.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA31</text>
+<text x="1068" y="337.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">MDC</text>
+<rect x="1223" y="329" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="323" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1244" y="325" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="337" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">73</text>
+<text x="1303.5" y="337.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA25</text>
+<text x="1348" y="337.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">PHY1_LED1</text>
+<rect x="1179" y="352" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="346" width="100" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="1150" y="348" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="360" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">9</text>
+<text x="1112.5" y="360.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA08</text>
+<text x="1068" y="360.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">JTAG_TRST</text>
+<rect x="1223" y="352" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="346" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1244" y="348" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="360" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">72</text>
+<text x="1303.5" y="360.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA28</text>
+<text x="1348" y="360.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">PHY0_LED1</text>
+<rect x="1179" y="375" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="369" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="371" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="383" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">10</text>
+<text x="1112.5" y="383.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF21</text>
+<text x="1068" y="383.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L05</text>
+<rect x="1223" y="375" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="369" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1244" y="371" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="383" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">71</text>
+<text x="1303.5" y="383.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF29</text>
+<text x="1348" y="383.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L03</text>
+<rect x="1179" y="398" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="392" width="100" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="1150" y="394" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="406" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">11</text>
+<text x="1112.5" y="406.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">RSTN</text>
+<rect x="1223" y="398" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="392" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1244" y="394" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="406" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">70</text>
+<text x="1303.5" y="406.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF31</text>
+<text x="1348" y="406.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L00</text>
+<rect x="1179" y="421" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="415" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="417" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="429" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">12</text>
+<text x="1112.5" y="429.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1223" y="421" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="415" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="417" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="429" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">69</text>
+<text x="1303.5" y="429.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF23</text>
+<text x="1348" y="429.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L10</text>
+<rect x="1179" y="444" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="438" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1150" y="440" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="452" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">13</text>
+<text x="1112.5" y="452.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA29</text>
+<text x="1068" y="452.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">PHY0_LED0</text>
+<rect x="1223" y="444" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="438" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="440" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="452" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">68</text>
+<text x="1303.5" y="452.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF04</text>
+<text x="1348" y="452.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L14</text>
+<rect x="1179" y="467" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="461" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1150" y="463" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="475" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">14</text>
+<text x="1112.5" y="475.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF28</text>
+<text x="1068" y="475.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L02</text>
+<rect x="1223" y="467" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="461" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1244" y="463" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="475" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">67</text>
+<text x="1303.5" y="475.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1179" y="490" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="484" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="486" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="498" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">15</text>
+<text x="1112.5" y="498.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF19</text>
+<text x="1068" y="498.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L08</text>
+<rect x="1223" y="490" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="484" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1244" y="486" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="498" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">66</text>
+<text x="1303.5" y="498.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF27</text>
+<text x="1348" y="498.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L06</text>
+<rect x="1179" y="513" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="507" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="509" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="521" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">16</text>
+<text x="1112.5" y="521.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF24</text>
+<text x="1068" y="521.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">V5_SENSE</text>
+<rect x="1223" y="513" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="507" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="509" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="521" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">65</text>
+<text x="1303.5" y="521.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF05</text>
+<text x="1348" y="521.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L15</text>
+<rect x="1179" y="536" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="530" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="532" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="544" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">17</text>
+<text x="1112.5" y="544.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1223" y="536" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="530" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1244" y="532" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="544" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">64</text>
+<text x="1303.5" y="544.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF26</text>
+<text x="1348" y="544.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L07</text>
+<rect x="1179" y="559" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="553" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1150" y="555" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="567" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">18</text>
+<text x="1112.5" y="567.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF25</text>
+<text x="1068" y="567.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L32</text>
+<rect x="1223" y="559" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="553" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="555" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="567" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">63</text>
+<text x="1303.5" y="567.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF20</text>
+<text x="1348" y="567.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L04</text>
+<rect x="1179" y="582" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="576" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="578" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="590" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">19</text>
+<text x="1112.5" y="590.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF14</text>
+<text x="1068" y="590.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L17</text>
+<rect x="1223" y="582" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="576" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="578" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="590" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">62</text>
+<text x="1303.5" y="590.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF12</text>
+<text x="1348" y="590.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L26</text>
+<rect x="1179" y="605" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="599" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="601" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="613" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">20</text>
+<text x="1112.5" y="613.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD31</text>
+<text x="1068" y="613.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">LED_USER1</text>
+<rect x="1223" y="605" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="599" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="601" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="613" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">61</text>
+<text x="1303.5" y="613.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF11</text>
+<text x="1348" y="613.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L19</text>
+<rect x="1179" y="628" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="622" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="624" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="636" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">21</text>
+<text x="1112.5" y="636.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF07</text>
+<text x="1068" y="636.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L29</text>
+<rect x="1223" y="628" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="622" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="624" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="636" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">60</text>
+<text x="1303.5" y="636.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF16</text>
+<text x="1348" y="636.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L13</text>
+<rect x="1179" y="651" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="645" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="647" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="659" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">22</text>
+<text x="1112.5" y="659.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1223" y="651" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="645" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="647" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="659" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">59</text>
+<text x="1303.5" y="659.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF22</text>
+<text x="1348" y="659.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L11</text>
+<rect x="1179" y="674" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="668" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="670" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="682" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">23</text>
+<text x="1112.5" y="682.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF01</text>
+<text x="1068" y="682.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L23</text>
+<rect x="1223" y="674" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="668" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="670" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="682" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">58</text>
+<text x="1303.5" y="682.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF17</text>
+<text x="1348" y="682.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L12</text>
+<rect x="1179" y="697" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="691" width="100" height="20" rx="4" fill="#b03a86" stroke="none" stroke-width="1"/>
+<rect x="1150" y="693" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="705" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#b03a86">24</text>
+<text x="1112.5" y="705.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD28</text>
+<text x="1068" y="705.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">QWIIC_SDA</text>
+<rect x="1223" y="697" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="691" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="693" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="705" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">57</text>
+<text x="1303.5" y="705.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF18</text>
+<text x="1348" y="705.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L09</text>
+<rect x="1179" y="720" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="714" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="716" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="728" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">25</text>
+<text x="1112.5" y="728.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD18</text>
+<text x="1068" y="728.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">CAN2_STB</text>
+<rect x="1223" y="720" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="714" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1244" y="716" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="728" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">56</text>
+<text x="1303.5" y="728.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1179" y="743" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="737" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="739" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="751" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">26</text>
+<text x="1112.5" y="751.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD20</text>
+<text x="1068" y="751.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">CAN1_RX</text>
+<rect x="1223" y="743" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="737" width="100" height="20" rx="4" fill="#b03a86" stroke="none" stroke-width="1"/>
+<rect x="1244" y="739" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="751" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#b03a86">55</text>
+<text x="1303.5" y="751.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD29</text>
+<text x="1348" y="751.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">QWIIC_SCL</text>
+<rect x="1179" y="766" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="760" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="762" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="774" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">27</text>
+<text x="1112.5" y="774.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1223" y="766" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="760" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="762" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="774" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">54</text>
+<text x="1303.5" y="774.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF15</text>
+<text x="1348" y="774.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L16</text>
+<rect x="1179" y="789" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="783" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1150" y="785" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="797" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">28</text>
+<text x="1112.5" y="797.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PE03</text>
+<text x="1068" y="797.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L33</text>
+<rect x="1223" y="789" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="783" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="785" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="797" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">53</text>
+<text x="1303.5" y="797.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF09</text>
+<text x="1348" y="797.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L24</text>
+<rect x="1179" y="812" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="806" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1150" y="808" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="820" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">29</text>
+<text x="1112.5" y="820.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PE04</text>
+<text x="1068" y="820.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L31</text>
+<rect x="1223" y="812" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="806" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="808" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="820" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">52</text>
+<text x="1303.5" y="820.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF00</text>
+<text x="1348" y="820.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L22</text>
+<rect x="1179" y="835" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="829" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="831" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="843" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">30</text>
+<text x="1112.5" y="843.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF06</text>
+<text x="1068" y="843.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L28</text>
+<rect x="1223" y="835" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="829" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="831" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="843" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">51</text>
+<text x="1303.5" y="843.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF03</text>
+<text x="1348" y="843.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L20</text>
+<rect x="1179" y="858" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="852" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="854" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="866" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">31</text>
+<text x="1112.5" y="866.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD21</text>
+<text x="1068" y="866.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">CAN1_TX</text>
+<rect x="1223" y="858" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="852" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="854" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="866" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">50</text>
+<text x="1303.5" y="866.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PE02</text>
+<text x="1348" y="866.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">LED_ERR</text>
+<rect x="1179" y="881" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="875" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="877" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="889" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">32</text>
+<text x="1112.5" y="889.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1223" y="881" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="875" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1244" y="877" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="889" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">49</text>
+<text x="1303.5" y="889.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">USB0_VBUS</text>
+<rect x="1179" y="904" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="898" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="900" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="912" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">33</text>
+<text x="1112.5" y="912.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF02</text>
+<text x="1068" y="912.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L21</text>
+<rect x="1223" y="904" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="898" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="900" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="912" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">48</text>
+<text x="1303.5" y="912.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF10</text>
+<text x="1348" y="912.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L18</text>
+<rect x="1179" y="927" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="921" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="923" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="935" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">34</text>
+<text x="1112.5" y="935.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD30</text>
+<text x="1068" y="935.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">LED_USER0</text>
+<rect x="1223" y="927" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="921" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="923" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="935" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">47</text>
+<text x="1303.5" y="935.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF08</text>
+<text x="1348" y="935.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L25</text>
+<rect x="1179" y="950" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="944" width="100" height="20" rx="4" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="946" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="958" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f8a8a">35</text>
+<text x="1112.5" y="958.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PF13</text>
+<text x="1068" y="958.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">EXT_L27</text>
+<rect x="1223" y="950" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="944" width="100" height="20" rx="4" fill="#c9741a" stroke="none" stroke-width="1"/>
+<rect x="1244" y="946" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="958" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#c9741a">46</text>
+<text x="1303.5" y="958.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PD19</text>
+<text x="1348" y="958.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">CAN1_STB</text>
+<rect x="1179" y="973" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="967" width="100" height="20" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<rect x="1150" y="969" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="981" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#5f6b7a">36</text>
+<text x="1112.5" y="981.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PE01</text>
+<text x="1068" y="981.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">LED_RUN</text>
+<rect x="1223" y="973" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="967" width="100" height="20" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1244" y="969" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="981" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd6">45</text>
+<text x="1303.5" y="981.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PE05</text>
+<text x="1348" y="981.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">EXT_L30</text>
+<rect x="1179" y="996" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="990" width="100" height="20" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="1150" y="992" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="1004" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#d64545">37</text>
+<text x="1112.5" y="1004.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">3V3</text>
+<rect x="1223" y="996" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="990" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1244" y="992" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="1004" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">44</text>
+<text x="1303.5" y="1004.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1179" y="1019" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="1013" width="100" height="20" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="1150" y="1015" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="1027" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#d64545">38</text>
+<text x="1112.5" y="1027.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">3V3</text>
+<rect x="1223" y="1019" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="1013" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1244" y="1015" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="1027" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">43</text>
+<text x="1303.5" y="1027.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">USB0_DN</text>
+<rect x="1179" y="1042" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="1036" width="100" height="20" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="1150" y="1038" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="1050" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#d64545">39</text>
+<text x="1112.5" y="1050.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">3V3</text>
+<rect x="1223" y="1042" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="1036" width="100" height="20" rx="4" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<rect x="1244" y="1038" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="1050" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#8a6d00">42</text>
+<text x="1303.5" y="1050.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">USB0_DP</text>
+<rect x="1179" y="1065" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1075" y="1059" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="1061" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1161" y="1073" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">40</text>
+<text x="1112.5" y="1073.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<rect x="1223" y="1065" width="14" height="8" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1241" y="1059" width="100" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1244" y="1061" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1255" y="1073" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">41</text>
+<text x="1303.5" y="1073.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<text x="740" y="153" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">부품 면</text>
+<text x="740" y="172" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">꽂으면 캐리어를 향하는 면</text>
+<rect x="575.5" y="189" width="329" height="282" rx="22.56" fill="#1f6b45" stroke="#134a2f" stroke-width="2"/>
+<circle cx="598.06" cy="448.44" r="18.8" fill="#d9b54a"/><circle cx="598.06" cy="448.44" r="10.34" fill="#fff"/>
+<circle cx="598.06" cy="211.56" r="18.8" fill="#d9b54a"/><circle cx="598.06" cy="211.56" r="10.34" fill="#fff"/>
+<circle cx="881.94" cy="448.44" r="18.8" fill="#d9b54a"/><circle cx="881.94" cy="448.44" r="10.34" fill="#fff"/>
+<circle cx="881.94" cy="211.56" r="18.8" fill="#d9b54a"/><circle cx="881.94" cy="211.56" r="10.34" fill="#fff"/>
+<rect x="661.04" y="198.87" width="165.44" height="34.78" rx="3" fill="#c9a227" stroke="none"/>
+<rect x="662.92" y="206.86" width="161.68" height="18.8" rx="2" fill="#2b2b2b" stroke="none"/>
+<text x="743.76" y="221.26" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">J1</text>
+<text x="652.11" y="230.13" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">1</text>
+<text x="835.41" y="230.13" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">40</text>
+<text x="835.41" y="210.39" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">41</text>
+<text x="652.11" y="210.39" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">80</text>
+<rect x="661.04" y="426.35" width="165.44" height="34.78" rx="3" fill="#c9a227" stroke="none"/>
+<rect x="662.92" y="434.34" width="161.68" height="18.8" rx="2" fill="#2b2b2b" stroke="none"/>
+<text x="743.76" y="448.74" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">J2</text>
+<text x="652.11" y="457.61" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">1</text>
+<text x="835.41" y="457.61" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">40</text>
+<text x="835.41" y="437.87" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">41</text>
+<text x="652.11" y="437.87" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">80</text>
+<rect x="713.68" y="273.6" width="112.8" height="112.8" rx="3" fill="#1d1d1d" stroke="none"/>
+<text x="770.08" y="335" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#eee">HPM6E8Y</text>
+<rect x="580.2" y="264.2" width="49.82" height="49.82" rx="3" fill="#1d1d1d" stroke="none"/>
+<text x="605.11" y="294.11" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#eee">FLASH</text>
+<rect x="580.67" y="357.26" width="48.88" height="46.06" rx="3" fill="#1d1d1d" stroke="none"/>
+<text x="605.11" y="385.29" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#eee">EEPROM</text>
+<rect x="699.11" y="392.98" width="28.2" height="28.2" rx="2" fill="#555" stroke="none"/>
+<rect x="864.55" y="314.96" width="23.5" height="30.08" rx="2" fill="#c9ced6" stroke="#8b929c"/>
+<path d="M575.5 487L904.5 487" stroke="#777" stroke-width="1.2" fill="none"/>
+<path d="M575.5 482L575.5 492" stroke="#777" stroke-width="1.2" fill="none"/>
+<path d="M904.5 482L904.5 492" stroke="#777" stroke-width="1.2" fill="none"/>
+<text x="740" y="504" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">35 × 30 mm · M2 홀 간격 30.2 × 25.2 mm</text>
+<text x="740" y="541" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">아랫면</text>
+<text x="740" y="560" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">꽂았을 때 위에서 보이는 면 · 점선은 반대 면의 커넥터</text>
+<rect x="575.5" y="577" width="329" height="282" rx="22.56" fill="#1f6b45" stroke="#134a2f" stroke-width="2"/>
+<circle cx="881.94" cy="836.44" r="18.8" fill="#d9b54a"/><circle cx="881.94" cy="836.44" r="10.34" fill="#fff"/>
+<circle cx="881.94" cy="599.56" r="18.8" fill="#d9b54a"/><circle cx="881.94" cy="599.56" r="10.34" fill="#fff"/>
+<circle cx="598.06" cy="836.44" r="18.8" fill="#d9b54a"/><circle cx="598.06" cy="836.44" r="10.34" fill="#fff"/>
+<circle cx="598.06" cy="599.56" r="18.8" fill="#d9b54a"/><circle cx="598.06" cy="599.56" r="10.34" fill="#fff"/>
+<rect x="653.52" y="586.87" width="165.44" height="34.78" rx="3" fill="none" stroke="#bfe0cd" stroke-dasharray="5 4" stroke-width="1.4"/>
+<text x="736.24" y="609.26" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">J1</text>
+<text x="827.89" y="618.13" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">1</text>
+<text x="644.59" y="618.13" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">40</text>
+<text x="644.59" y="598.39" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">41</text>
+<text x="827.89" y="598.39" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">80</text>
+<rect x="653.52" y="814.35" width="165.44" height="34.78" rx="3" fill="none" stroke="#bfe0cd" stroke-dasharray="5 4" stroke-width="1.4"/>
+<text x="736.24" y="836.74" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">J2</text>
+<text x="827.89" y="845.61" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">1</text>
+<text x="644.59" y="845.61" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">40</text>
+<text x="644.59" y="825.87" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">41</text>
+<text x="827.89" y="825.87" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#fff">80</text>
+<path d="M621.09 581.23h20.68l-20.68 20.68z" fill="#fff"/>
+<text x="740" y="720" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">BARAM-H6E-SOM</text>
+<text x="740" y="740" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#cfe6d9">삼각형: 방향 표시</text>
+<circle cx="883.162" cy="690.364" r="4.7" fill="#d9b54a"/>
+<circle cx="883.162" cy="690.364" r="2.82" fill="#fff"/>
+<circle cx="895.1" cy="690.364" r="4.7" fill="#d9b54a"/>
+<circle cx="895.1" cy="690.364" r="2.82" fill="#fff"/>
+<circle cx="883.162" cy="702.302" r="3.76" fill="#d9b54a"/>
+<circle cx="895.1" cy="702.302" r="3.76" fill="#d9b54a"/>
+<circle cx="883.162" cy="714.24" r="3.76" fill="#d9b54a"/>
+<circle cx="895.1" cy="714.24" r="3.76" fill="#d9b54a"/>
+<circle cx="883.162" cy="726.178" r="3.76" fill="#d9b54a"/>
+<circle cx="895.1" cy="726.178" r="3.76" fill="#d9b54a"/>
+<circle cx="883.162" cy="738.116" r="3.76" fill="#d9b54a"/>
+<circle cx="895.1" cy="738.116" r="3.76" fill="#d9b54a"/>
+<text x="889.178" y="674.76" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">J3</text>
+<text x="740" y="899" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">J3 · JTAG 패드</text>
+<text x="740" y="918" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">아랫면 1.27 mm 2×5 · 1, 2번은 도금 구멍 0.6 mm</text>
+<rect x="648" y="935" width="74" height="20" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="697" y="937" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="708" y="949" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#d64545">1</text>
+<text x="672.5" y="949.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">3V3</text>
+<circle cx="731" cy="945" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<circle cx="731" cy="945" r="3.4" fill="#fff" stroke="#7a5d10"/>
+<rect x="758" y="935" width="74" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="761" y="937" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="772" y="949" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">2</text>
+<text x="807.5" y="949.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA04</text>
+<text x="839" y="949.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">JTAG_TDO</text>
+<circle cx="749" cy="945" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<circle cx="749" cy="945" r="3.4" fill="#fff" stroke="#7a5d10"/>
+<rect x="648" y="958" width="74" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="697" y="960" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="708" y="972" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">3</text>
+<text x="672.5" y="972.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA05</text>
+<text x="641" y="972.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">JTAG_TDI</text>
+<circle cx="731" cy="968" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<rect x="758" y="958" width="74" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="761" y="960" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="772" y="972" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">4</text>
+<text x="807.5" y="972.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA06</text>
+<text x="839" y="972.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">JTAG_TCK</text>
+<circle cx="749" cy="968" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<rect x="648" y="981" width="74" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="697" y="983" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="708" y="995" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">5</text>
+<text x="672.5" y="995.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA07</text>
+<text x="641" y="995.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">JTAG_TMS</text>
+<circle cx="731" cy="991" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<rect x="758" y="981" width="74" height="20" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="761" y="983" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="772" y="995" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a4fc9">6</text>
+<text x="807.5" y="995.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA08</text>
+<text x="839" y="995.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">JTAG_TRST</text>
+<circle cx="749" cy="991" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<rect x="648" y="1004" width="74" height="20" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="697" y="1006" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="708" y="1018" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2e9e5b">7</text>
+<text x="672.5" y="1018.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA01</text>
+<text x="641" y="1018.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333">DBG_RX</text>
+<circle cx="731" cy="1014" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<rect x="758" y="1004" width="74" height="20" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="761" y="1006" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="772" y="1018" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2e9e5b">8</text>
+<text x="807.5" y="1018.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">PA00</text>
+<text x="839" y="1018.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333">DBG_TX</text>
+<circle cx="749" cy="1014" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<rect x="648" y="1027" width="74" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="697" y="1029" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="708" y="1041" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">9</text>
+<text x="672.5" y="1041.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<circle cx="731" cy="1037" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<rect x="758" y="1027" width="74" height="20" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="761" y="1029" width="22" height="16" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="772" y="1041" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3b3b3b">10</text>
+<text x="807.5" y="1041.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">GND</text>
+<circle cx="749" cy="1037" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>
+<rect x="88" y="1112" width="16" height="16" rx="3" fill="#d64545" stroke="none" stroke-width="1"/>
+<text x="111" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">3.3 V 전원</text>
+<rect x="207.4" y="1112" width="16" height="16" rx="3" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<text x="230.4" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">GND</text>
+<rect x="286.2" y="1112" width="16" height="16" rx="3" fill="#8a6d00" stroke="none" stroke-width="1"/>
+<text x="309.2" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">이더넷 · USB</text>
+<rect x="413" y="1112" width="16" height="16" rx="3" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<text x="436" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">GPIO</text>
+<rect x="500.4" y="1112" width="16" height="16" rx="3" fill="#0f8a8a" stroke="none" stroke-width="1"/>
+<text x="523.4" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">GPIO (ADC 가능)</text>
+<rect x="653.6" y="1112" width="16" height="16" rx="3" fill="#c9741a" stroke="none" stroke-width="1"/>
+<text x="676.6" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">CAN</text>
+<rect x="732.4" y="1112" width="16" height="16" rx="3" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<text x="755.4" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">UART</text>
+<rect x="819.8" y="1112" width="16" height="16" rx="3" fill="#b03a86" stroke="none" stroke-width="1"/>
+<text x="842.8" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">I2C</text>
+<rect x="898.6" y="1112" width="16" height="16" rx="3" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<text x="921.6" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">JTAG · 리셋 · 부팅</text>
+<rect x="1058" y="1112" width="16" height="16" rx="3" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<text x="1081" y="1125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#222">스위치 · LED 용 GPIO</text>
+</svg>

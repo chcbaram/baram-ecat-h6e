@@ -209,6 +209,34 @@ DBG 포트로는 ISP 를 할 수 없습니다. 부트롬이 쓰는 UART 는 UART
 
 <img src="docs/images/board-top.png" width="760" alt="BARAM-ECAT-H6E R1.0 윗면 3D 모습">
 
+## SoM: BARAM-H6E-SOM
+
+MCU 와 플래시, EEPROM 만 따로 뗀 작은 모듈입니다. 커넥터 두 개로 캐리어 보드에 꽂아 씁니다. 설계와 생산 파일까지 끝났고, 아직 제작하지 않았습니다.
+
+| 항목 | 내용 |
+|---|---|
+| MCU | HPM6E8YIGN1 (RISC-V 듀얼 코어 600 MHz, 내장 플래시 4 MB, BGA196) |
+| 저장용 플래시 | W25Q128JV 16 MB (SPI7, 4선) |
+| ESC EEPROM | AT24C32 |
+| 클럭 | 24 MHz 크리스털 |
+| 커넥터 | DF40C-80DP-0.4V(51) ×2 (0.4 mm 80핀). 신호 126, GND 28, 3.3 V 6핀 |
+| 캐리어 쪽 커넥터 | DF40HC(3.0)-80DS-0.4V(51) ×2, 보드 간격 3.0 mm |
+| 이더넷 / USB | 100BASE-TX PHY 2포트 신호, USB 2.0 High-Speed 1개 |
+| IO | 위 보드의 확장 헤더와 같은 GPIO 68개. 그 밖에 CAN 4채널, UART 2개, I2C 1개, 스위치·LED 용 GPIO |
+| 디버그 | JTAG (커넥터, 아랫면 1.27 mm 2×5 패드) |
+| 전원 | 3.3 V 하나만 공급. 코어 전원은 MCU 내장 DCDC 로 만듦. 소비 전류는 아직 재지 않음 |
+| 부팅 | BOOT_MODE0·1 을 SoM 에서 풀다운. 그대로 두면 내장 플래시로 부팅 |
+| 기판 | 35 × 30 mm, 6층, 1.6 mm, 부품은 한 면에만. M2 홀 4개 (간격 30.2 × 25.2 mm) |
+
+<a href="docs/images/som-block.svg"><img src="docs/images/som-block.svg" width="900" alt="BARAM-H6E-SOM 블록도. 가운데 HPM6E8Y 와 플래시, EEPROM, 크리스털, 왼쪽 J1 과 오른쪽 J2 를 거쳐 캐리어 보드로 나가는 신호, 아래에 JTAG 패드와 전원 흐름"></a>
+
+<a href="docs/images/som-pinout.svg"><img src="docs/images/som-pinout.svg" width="1000" alt="BARAM-H6E-SOM R1.0 핀맵. 왼쪽 J1 과 오른쪽 J2 의 80핀씩, 가운데에 부품 면과 아랫면 그림, 아래에 JTAG 패드 J3"></a>
+
+- **캐리어에 있어야 하는 것:** 3.3 V 전원, 트랜스포머가 들어 있는 RJ45, USB 커넥터, CAN 트랜시버, 리셋·부팅 버튼. I2C5(QWIIC)와 USER 버튼의 풀업도 SoM 에는 없습니다.
+- **핀 번호는 SoM 쪽 커넥터 기준입니다.** SoM 이 뒤집혀 꽂히므로 캐리어 소켓의 번호와 다를 수 있습니다. 캐리어를 그릴 때 소켓 풋프린트로 확인하세요.
+- IO 는 **3.3 V 전용**입니다. GPIO 의 핀 기능은 위 [확장 헤더 표](#확장-헤더-ext-l-ext-r)에서 MCU 핀 이름으로 찾을 수 있습니다.
+- 생산 파일은 [`hardware/production/BARAM-H6E-SOM`](hardware/production/BARAM-H6E-SOM) 에 있습니다. 적층은 **JLC06161H-3313** 을 고릅니다. 설계 기준과 남은 확인 항목은 [`docs/som.md`](docs/som.md) 에 있습니다.
+
 ## 생산 파일
 
 [`hardware/production/BARAM-ECAT-H6E`](hardware/production/BARAM-ECAT-H6E) 에 JLCPCB 주문용 거버, BOM, 부품 좌표(CPL)가 있습니다. 부품은 45종 165개입니다.
@@ -221,12 +249,13 @@ DBG 포트로는 ISP 를 할 수 없습니다. 부트롬이 쓰는 UART 는 UART
 
 | 위치 | 내용 |
 |---|---|
-| [`hardware/BARAM-ECAT-H6E`](hardware/BARAM-ECAT-H6E) | EasyEDA Pro 프로젝트 (회로도 7페이지, PCB) |
+| [`hardware/BARAM-ECAT-H6E`](hardware/BARAM-ECAT-H6E) | EasyEDA Pro 프로젝트 (회로도 7페이지, PCB). SoM 회로도 3페이지와 PCB 도 같은 프로젝트에 있음 |
 | [`hardware/production`](hardware/production) | 거버, BOM, CPL (보드별 폴더) |
 | [`docs/STATUS.md`](docs/STATUS.md) | 진행 상태, 회로·배선 기준, 남은 확인 항목 |
+| [`docs/som.md`](docs/som.md) | SoM 설계 기준과 상태 |
 | [`docs/changes.md`](docs/changes.md) | 설계 중 바뀐 결정과 확장 핀 표 원본 |
 | [`docs/ethercat-devboard-handoff-v2.md`](docs/ethercat-devboard-handoff-v2.md) | 처음 요구사항 문서 (바뀐 내용은 `changes.md` 가 우선) |
-| [`tools/easyeda`](tools/easyeda/README.md) | 회로도·PCB 생성, 배선, 검사 스크립트 |
+| [`tools/easyeda`](tools/easyeda/README.md) | 회로도·PCB 생성, 배선, 검사 스크립트 (SoM 은 [`tools/easyeda-som`](tools/easyeda-som)) |
 
 그림과 확장 헤더 표는 `python3 docs/images/gen_images.py` 로 다시 만듭니다.
 

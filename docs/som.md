@@ -3,6 +3,27 @@
 MCU 와 플래시·EEPROM 만 따로 뗀 모듈. 같은 EasyEDA 프로젝트 안의 새 보드 `ECAT-H6E-SOM`(회로도 `SCH-ECAT-H6E-SOM`, PCB `PCB-ECAT-H6E-SOM`)이다.
 **기존 보드(SCH/PCB-ECAT-H6E)는 고치지 않는다** [사용자 조건]. 작업 전후에 `sh tools/easyeda-som/setup/check_base.sh` 로 확인한다. 바뀌는 기존 파일은 문서 목록인 `.eprj3` 하나다.
 
+## 기본 사양
+
+| 항목 | 내용 |
+|---|---|
+| MCU | HPM6E8YIGN1 (RISC-V 듀얼 코어 600 MHz, 내장 플래시 4 MB, BGA196) |
+| 저장용 플래시 | W25Q128JV 16 MB (SPI7, 4선) |
+| ESC EEPROM | AT24C32 |
+| 클럭 | 24 MHz 크리스털 |
+| 커넥터 | DF40C-80DP-0.4V(51) ×2 (0.4 mm 80핀). 신호 126, GND 28, 3.3 V 6핀 |
+| 캐리어 쪽 커넥터 | DF40HC(3.0)-80DS-0.4V(51) ×2, 보드 간격 3.0 mm |
+| 이더넷 / USB | 100BASE-TX PHY 2포트 신호, USB 2.0 High-Speed 1개 |
+| IO | 기존 보드의 확장 헤더와 같은 GPIO 68개. 그 밖에 CAN 4채널, UART 2개, I2C 1개, 스위치·LED 용 GPIO |
+| 디버그 | JTAG (커넥터, 아랫면 1.27 mm 2×5 패드) |
+| 전원 | 3.3 V 하나만 공급. 코어 전원은 MCU 내장 DCDC 로 만듦. 소비 전류는 아직 재지 않음 |
+| 부팅 | BOOT_MODE0·1 을 SoM 에서 풀다운. 그대로 두면 내장 플래시로 부팅 |
+| 기판 | 35 × 30 mm, 6층, 1.6 mm, 부품은 한 면에만. M2 홀 4개 (간격 30.2 × 25.2 mm) |
+
+이 표는 [README 의 SoM 절](../README.md#som-baram-h6e-som)에도 있다. 값을 바꾸면 두 곳을 함께 고친다.
+
+<a href="images/som-block.svg"><img src="images/som-block.svg" width="900" alt="BARAM-H6E-SOM 블록도. 가운데 HPM6E8Y 와 플래시, EEPROM, 크리스털, 왼쪽 J1 과 오른쪽 J2 를 거쳐 캐리어 보드로 나가는 신호, 아래에 JTAG 패드와 전원 흐름"></a>
+
 ## 결정 [사용자]
 
 - 35 × 30 mm, 6층, 1.6 mm, 단면 실장. M2 구멍 4개(3 mm 단품 서포트). 외곽 모서리는 R2.4 로 구멍과 중심이 같다(링에서 외곽까지 어디서나 0.4) [사용자].
@@ -12,6 +33,10 @@ MCU 와 플래시·EEPROM 만 따로 뗀 모듈. 같은 EasyEDA 프로젝트 안
 ## 커넥터
 
 - 신호 126, GND 28, +3V3 6. 핀 표의 원본은 `tools/easyeda-som/conn.json`(회로도 CONN 페이지와 같다). 배선이 풀리는 배정을 골라 정했다.
+- 그림: 핀맵 `docs/images/som-pinout.svg`, 블록도 `docs/images/som-block.svg`. 핀 표를 읽어 `python3 docs/images/gen_images.py` 가 만든다. **핀 배정을 바꾸면 다시 만든다.**
+
+<a href="images/som-pinout.svg"><img src="images/som-pinout.svg" width="1000" alt="SoM 커넥터 J1, J2 와 JTAG 패드 J3 의 핀맵"></a>
+
 - **캐리어를 만들 때:** SoM 이 뒤집혀 꽂히므로 플러그와 소켓의 핀 번호가 거울 관계일 수 있다. 소켓 풋프린트로 대응표를 확인한 뒤 그린다.
 - 패드 폭: **0.20 mm 로 둔다**(라이브러리 값). Hirose DF40 자료의 권장 패턴이 0.2 ±0.02, 간격 0.4 이다. JLCPCB 표의 최소 SMD 패드는 0.25 이지만, 0.25 로 넓히면 패드 사이가 0.15 로 줄어 솔더마스크 띠(초록 최소 0.10)가 남지 않는다. JLCPCB 의 DFM 답은 주문할 때 본다.
 - 180도 돌려 꽂기: 구멍은 대칭이라 맞고 커넥터는 0.8 mm 어긋난다. **구멍을 옮기거나 커넥터를 더 옮기지 않고 실크로 구분한다** [사용자: 구멍 유지, 배선에 부담 주지 않기]. SoM 아랫면의 왼쪽 위(J1 쪽) M2 구멍 옆에 채운 직각삼각형(변 2.2)이 있다 [사용자]. 나사를 끼워도 보인다. 캐리어 윗면의 같은 구석에도 같은 삼각형을 넣는다.

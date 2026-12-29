@@ -2,11 +2,12 @@
 
     python3 docs/images/gen_images.py
 
-pinout.svg(커넥터 핀맵), block.svg(블록도) 를 만들고 README.md 의 확장 헤더 표를 갱신한다.
+pinout.svg(커넥터 핀맵), block.svg(블록도), som-pinout.svg(SoM 핀맵), som-block.svg(SoM 블록도) 를 만들고 README.md 의 확장 헤더 표를 갱신한다.
 확장 헤더 핀은 docs/changes.md 의 표를 그대로 읽는다. 커넥터 위치는 PCB 좌표(mm, 가로 화면)다.
 """
 import os
 import re
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
@@ -199,22 +200,28 @@ def pinout(ext):
 
 
 # ------------------------------------------------------------------ 블록도
+def arrow():
+    add('<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
+        '<path d="M0 0L10 5L0 10z" fill="#666"/></marker></defs>')
+
+
+def box(x, y, w, h, t, sub="", col="#2f6fd6", bg="#f5f8fe", dash=False):
+    add(f'<rect x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" rx="8" fill="{bg}" stroke="{col}" stroke-width="1.8"' + (' stroke-dasharray="6 4"' if dash else "") + "/>")
+    cy = y + h / 2
+    text(x + w / 2, cy + (5 if not sub else -4), t, 15, "bold", "middle")
+    if sub:
+        text(x + w / 2, cy + 16, sub, 12.5, "normal", "middle", "#555")
+
+
+def wire(pts, both=True):
+    path(pts, "#666", 1.8, (' marker-start="url(#a)"' if both else "") + ' marker-end="url(#a)"')
+
+
 def block():
     W, H = 1400, 1010
     begin(W, H, "BARAM-ECAT-H6E R1.0 블록도")
-    add('<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
-        '<path d="M0 0L10 5L0 10z" fill="#666"/></marker></defs>')
+    arrow()
     text(40, 50, "BARAM-ECAT-H6E R1.0 — Block Diagram", 26, "bold")
-
-    def box(x, y, w, h, t, sub="", col="#2f6fd6", bg="#f5f8fe"):
-        rect(x, y, w, h, bg, col, 8, 1.8)
-        cy = y + h / 2
-        text(x + w / 2, cy + (5 if not sub else -4), t, 15, "bold", "middle")
-        if sub:
-            text(x + w / 2, cy + 16, sub, 12.5, "normal", "middle", "#555")
-
-    def wire(pts, both=True):
-        path(pts, "#666", 1.8, (' marker-start="url(#a)"' if both else "") + ' marker-end="url(#a)"')
 
     MX, MW, MY, MH = 520, 360, 180, 510
     rect(MX, MY, MW, MH, "#5b2a86", "#3d1b5c", 14, 2)
@@ -287,6 +294,220 @@ def block():
     save("block.svg")
 
 
+# ------------------------------------------------------------------ SoM 핀맵
+def som_pins():
+    """{'J1': {핀번호: (MCU 핀, 신호 이름)}, 'J2': ...}. 원본은 tools/easyeda-som/conn.json(커넥터)과 기존 보드의 신호 표"""
+    sys.path.insert(0, os.path.join(ROOT, "tools", "easyeda-som"))
+    from nets_som import CONN, SIG
+    ball = {net: pin for pin, net in SIG.items()}
+    out = {j: {int(n): (ball.get(net, net.replace("+", "")), net) for n, net in CONN[j].items()} for j in ("J1", "J2")}
+    assert all(sorted(v) == list(range(1, 81)) for v in out.values())
+    return out
+
+
+def som_pinout(ext):
+    W, H, Y0, DY = 1480, 1170, 172, 23
+    K = {**C, "eth": "#8a6d00", "sys": "#5f6b7a"}
+    adc = {v[0] for side in ext.values() for v in side.values() if v[2] == "adc"}
+
+    def kind(pin, net):
+        if net == "+3V3":
+            return "pwr"
+        if net == "GND":
+            return "gnd"
+        if net.startswith(("PHY", "MD", "USB0")):
+            return "eth"
+        if net.startswith(("JTAG", "BOOT", "RSTN", "WKUP")):
+            return "jtag"
+        for head, k in (("CAN", "can"), ("QWIIC", "i2c"), ("UART", "uart"), ("DBG", "uart"), ("V5", "adc"), ("EXT", "adc" if pin in adc else "io")):
+            if net.startswith(head):
+                return k
+        return "sys"
+
+    def tag(x, y, num, label, k, w, left, net=""):
+        """left: 커넥터 왼쪽 줄. 번호 칸은 커넥터 쪽, 신호 이름은 바깥쪽"""
+        rect(x, y - 10, w, 20, K[k], rx=4)
+        nx = x + w - 25 if left else x + 3
+        rect(nx, y - 8, 22, 16, "#fff", rx=3)
+        text(nx + 11, y + 4, num, 11, "bold", "middle", K[k])
+        text(x + (w - 25) / 2 + (0 if left else 25), y + 4.5, label, 12, "bold", "middle", "#fff")
+        if net:
+            text(x - 7 if left else x + w + 7, y + 4.5, net, 12, "normal", "end" if left else "start", "#333")
+
+    begin(W, H, "BARAM-H6E-SOM R1.0 커넥터 핀맵")
+    text(40, 50, "BARAM-H6E-SOM R1.0 — Connector Pinout", 26, "bold")
+    text(40, 78, "색 칸은 MCU 핀 이름, 바깥 글자는 회로도의 신호 이름 · J1, J2 는 부품 면에서 본 커넥터를 시계 방향으로 90도 돌린 모양", 15, fill="#555")
+
+    def column(cx, ref, pins):
+        tw, bw = 100, 46
+        text(cx, Y0 - 48, ref, 22, "bold", "middle")
+        text(cx, Y0 - 28, "DF40C-80DP-0.4V(51)", 12, "normal", "middle", "#555")
+        rect(cx - bw / 2, Y0 - 16, bw, 39 * DY + 32, "#2b2b2b", rx=5)
+        rect(cx - 7, Y0 - 6, 14, 39 * DY + 12, "#4a4a4a", rx=3)
+        for i in range(40):
+            y = Y0 + i * DY
+            for n, left in ((1 + i, True), (80 - i, False)):
+                pin, net = pins[n]
+                px = cx - bw / 2 - 6 if left else cx + bw / 2 - 8
+                rect(px, y - 4, 14, 8, "#d9b54a", "#7a5d10")
+                tag(cx - bw / 2 - 10 - tw if left else cx + bw / 2 + 10, y, n, pin, kind(pin, net), tw, left,
+                    "" if net.replace("+", "") == pin else net)
+
+    pins = som_pins()
+    column(272, "J1", pins["J1"])
+    column(W - 272, "J2", pins["J2"])
+
+    # 가운데: 보드 두 면. 좌표는 mm, 원점은 보드 중심, 위가 +y (tools/easyeda-som/pcb/layout.py 와 같다)
+    S, CX = 9.4, W / 2
+    PCB, EDGE = "#1f6b45", "#134a2f"
+
+    def board(cy, bottom):
+        X = lambda x: CX + (-x if bottom else x) * S
+        Y = lambda y: cy - y * S
+
+        def box(x, y, w, h, fill, stroke="none", rx=2, extra=""):
+            add(f'<rect x="{X(x) - w * S / 2:g}" y="{Y(y) - h * S / 2:g}" width="{w * S:g}" height="{h * S:g}" rx="{rx}" fill="{fill}" stroke="{stroke}"{extra}/>')
+
+        rect(CX - 17.5 * S, cy - 15 * S, 35 * S, 30 * S, PCB, EDGE, 2.4 * S, 2)
+        for mx in (-15.1, 15.1):
+            for my in (-12.6, 12.6):
+                add(f'<circle cx="{X(mx):g}" cy="{Y(my):g}" r="{2 * S:g}" fill="#d9b54a"/><circle cx="{X(mx):g}" cy="{Y(my):g}" r="{1.1 * S:g}" fill="#fff"/>')
+        for ref, jy in (("J1", 12.1), ("J2", -12.1)):
+            if bottom:
+                box(0.4, jy, 17.6, 3.7, "none", "#bfe0cd", 3, ' stroke-dasharray="5 4" stroke-width="1.4"')
+            else:
+                box(0.4, jy, 17.6, 3.7, "#c9a227", rx=3)
+                box(0.4, jy, 17.2, 2.0, "#2b2b2b", rx=2)
+            text(X(0.4), Y(jy) + 5, ref, 13, "bold", "middle", "#fff")
+            for n, nx, ny in ((1, -7.4, -1), (40, 8.2, -1), (41, 8.2, 1), (80, -7.4, 1)):   # 커넥터 네 끝의 핀 번호
+                out = -1 if nx < 0 else 1
+                text(X(nx + out * 1.95), Y(jy + ny * 1.05) + 4, n, 10.5, "bold", "middle", "#fff")
+        return X, Y, box
+
+    cy1, cy2 = 330, 718
+    text(CX, cy1 - 15 * S - 36, "부품 면", 16, "bold", "middle")
+    text(CX, cy1 - 15 * S - 17, "꽂으면 캐리어를 향하는 면", 12.5, "normal", "middle", "#555")
+    X, Y, box = board(cy1, False)
+    for n, x, y, w, h, size in (("HPM6E8Y", 3.2, 0, 12, 12, 15), ("FLASH", -14.35, 4.35, 5.3, 5.3, 10.5), ("EEPROM", -14.35, -5.35, 5.2, 4.9, 10.5)):
+        box(x, y, w, h, "#1d1d1d", rx=3)
+        text(X(x), Y(y) + 5, n, size, "bold", "middle", "#eee")
+    box(-2.85, -8.2, 3, 3, "#555")
+    box(14.5, 0, 2.5, 3.2, "#c9ced6", "#8b929c")
+    yb = cy1 + 15 * S + 16
+    path([(CX - 17.5 * S, yb), (CX + 17.5 * S, yb)], "#777", 1.2)
+    for x in (CX - 17.5 * S, CX + 17.5 * S):
+        path([(x, yb - 5), (x, yb + 5)], "#777", 1.2)
+    text(CX, yb + 17, "35 × 30 mm · M2 홀 간격 30.2 × 25.2 mm", 12.5, "normal", "middle", "#555")
+
+    text(CX, cy2 - 15 * S - 36, "아랫면", 16, "bold", "middle")
+    text(CX, cy2 - 15 * S - 17, "꽂았을 때 위에서 보이는 면 · 점선은 반대 면의 커넥터", 12.5, "normal", "middle", "#555")
+    X, Y, box = board(cy2, True)
+    add(f'<path d="M{CX - 12.65 * S:g} {cy2 - 14.55 * S:g}h{2.2 * S:g}l{-2.2 * S:g} {2.2 * S:g}z" fill="#fff"/>')
+    text(CX, cy2 + 2, "BARAM-H6E-SOM", 17, "bold", "middle", "#fff")
+    text(CX, cy2 + 22, "삼각형: 방향 표시", 11.5, "normal", "middle", "#cfe6d9")
+    for i in range(5):
+        for x in (-15.23, -16.5):
+            hole = i == 0
+            add(f'<circle cx="{X(x):g}" cy="{Y(2.94 - 1.27 * i):g}" r="{(0.5 if hole else 0.4) * S:g}" fill="#d9b54a"/>')
+            if hole:
+                add(f'<circle cx="{X(x):g}" cy="{Y(2.94):g}" r="{0.3 * S:g}" fill="#fff"/>')
+    text(X(-15.87), Y(4.6), "J3", 12, "bold", "middle", "#fff")
+
+    y3 = cy2 + 15 * S + 40
+    text(CX, y3, "J3 · JTAG 패드", 16, "bold", "middle")
+    text(CX, y3 + 19, "아랫면 1.27 mm 2×5 · 1, 2번은 도금 구멍 0.6 mm", 12.5, "normal", "middle", "#555")
+    J = (("3V3", ""), ("PA04", "JTAG_TDO"), ("PA05", "JTAG_TDI"), ("PA06", "JTAG_TCK"), ("PA07", "JTAG_TMS"), ("PA08", "JTAG_TRST"),
+         ("PA01", "DBG_RX"), ("PA00", "DBG_TX"), ("GND", ""), ("GND", ""))
+    for n, (pin, net) in enumerate(J, 1):
+        left, y = n % 2 == 1, y3 + 46 + (n - 1) // 2 * DY
+        tag(CX - 18 - 74 if left else CX + 18, y, n, pin, kind(pin, net or {"3V3": "+3V3"}.get(pin, pin)), 74, left, net)
+        add(f'<circle cx="{CX - 9 if left else CX + 9:g}" cy="{y:g}" r="6.5" fill="#d9b54a" stroke="#7a5d10"/>')
+        if n < 3:
+            add(f'<circle cx="{CX - 9 if left else CX + 9:g}" cy="{y:g}" r="3.4" fill="#fff" stroke="#7a5d10"/>')
+
+    leg = (("pwr", "3.3 V 전원"), ("gnd", "GND"), ("eth", "이더넷 · USB"), ("io", "GPIO"), ("adc", "GPIO (ADC 가능)"), ("can", "CAN"),
+           ("uart", "UART"), ("i2c", "I2C"), ("jtag", "JTAG · 리셋 · 부팅"), ("sys", "스위치 · LED 용 GPIO"))
+    x = 88
+    for k, t in leg:
+        rect(x, H - 58, 16, 16, K[k], rx=3)
+        text(x + 23, H - 45, t, 13.5)
+        x += 23 + sum(12 if ord(c) > 0x3000 else 4 if c in " ·()" else 8.6 for c in t) + 30
+    save("som-pinout.svg")
+
+
+# ------------------------------------------------------------------ SoM 블록도
+def som_block():
+    W, H = 1400, 1090
+    begin(W, H, "BARAM-H6E-SOM R1.0 블록도")
+    arrow()
+    text(40, 50, "BARAM-H6E-SOM R1.0 — Block Diagram", 26, "bold")
+    text(40, 78, "점선 상자는 캐리어 보드에 두는 것 · 선 위의 숫자는 커넥터 핀 수 (J1, J2 에 GND 14핀과 3.3 V 3핀씩 더 있음)", 15, fill="#555")
+
+    SX, SW, SY, SH = 290, 820, 104, 962
+    rect(SX, SY, SW, SH, "#f3faf6", "#1f6b45", 16, 2.4)
+    text(SX + 20, SY + 30, "BARAM-H6E-SOM", 16, "bold", fill="#1f6b45")
+    text(SX + 20, SY + 49, "35 × 30 mm", 12.5, fill="#1f6b45")
+    MX, MW, MY, MH = 500, 400, 246, 490
+    rect(MX, MY, MW, MH, "#5b2a86", "#3d1b5c", 14, 2)
+    text(MX + MW / 2, MY + 226, "HPM6E8YIGN1", 23, "bold", "middle", "#fff")
+    for k, t in enumerate(("RISC-V 듀얼 코어", "600 MHz", "내장 플래시 4 MB")):
+        text(MX + MW / 2, MY + 252 + k * 20, t, 14, "normal", "middle", "#e6daf3")
+
+    E, U, N, I, G, A = ("#7a4fc9", "#f8f5fd"), ("#2e9e5b", "#f3fbf6"), ("#c9741a", "#fef8f1"), ("#b03a86", "#fdf4fa"), ("#777", "#f7f7f7"), ("#0f8a8a", "#f1fafa")
+    # (이름, 설명, MCU 쪽 이름, 색, 양방향, 이 줄에 들어가는 신호)
+    left = [("이더넷 P0", "트랜스포머 내장 RJ45", "PHY0", E, True, r"PHY0_[TR]D"), ("GPIO 34개", "PB, PC", "GPIO", A, True, r"EXT_R"),
+            ("CAN2~4", "CAN 트랜시버", "MCAN4 · 6 · 7", N, True, r"CAN"), ("UART14", "시리얼", "UART14", U, True, r"UART14"),
+            ("JTAG", "TDO · TDI · TCK · TMS", "JTAG", U, True, r"JTAG"), ("부팅 · 스위치 · 버튼", "BOOT 2 · ID, CFG 8 · USER 1", "BOOT · GPIO", G, False, r"BOOT|ID\d|CFG|BTN")]
+    right = [("이더넷 P1", "RJ45 · PHY LED · MDIO", "PHY1", E, True, r"PHY|MD"), ("USB 2.0 High-Speed", "USB 커넥터", "USB0", U, True, r"USB0"),
+             ("GPIO 34개", "PE, PF (ADC 24개)", "GPIO · ADC", A, True, r"EXT_L"), ("CAN1", "CAN 트랜시버 · CAN2 STB", "MCAN5", N, True, r"CAN"),
+             ("I2C5 · UART0", "QWIIC · 디버그 UART", "I2C5 · UART0", I, True, r"QWIIC|DBG"), ("리셋 · LED · 기타", "WKUP · TRST · 5 V 감지", "RSTN · GPIO", G, True, r"RSTN|LED|WKUP|JTAG|V5")]
+    pins, bh, step = som_pins(), 56, 78
+    for ref, rows, bx, jx in (("J1", left, 30, SX + 14), ("J2", right, W - 230, SX + SW - 58)):
+        rect(jx, MY, 44, MH, "#2b2b2b", rx=6)
+        text(jx + 28, MY + MH / 2, f"{ref} · DF40C 80핀", 15, "bold", "middle", "#fff", rotate=-90)
+        L, rest = ref == "J1", [net for _, net in pins[ref].values() if net not in ("GND", "+3V3")]
+        for k, (t, sub, port, col, both, pat) in enumerate(rows):
+            y = MY + 22 + k * step
+            c = y + bh / 2
+            n = len([v for v in rest if re.match(pat, v)])
+            rest = [v for v in rest if not re.match(pat, v)]
+            box(bx, y, 200, bh, t, sub, *col, dash=True)
+            wire([(bx + 202, c), (jx - 2, c)] if L else [(bx - 2, c), (jx + 46, c)], both)
+            wire([(jx + 46, c), (MX - 2, c)] if L else [(jx - 2, c), (MX + MW + 2, c)], both)
+            text((bx + 202 + SX) / 2 if L else (bx - 2 + SX + SW) / 2, c - 8, n, 12.5, "bold", "middle", "#444")
+            text(MX + 14 if L else MX + MW - 14, c + 5, port, 13, "bold", "start" if L else "end", "#fff")
+        assert not rest, (ref, rest)
+
+    for k, (t, sub, port, col) in enumerate((("W25Q128JV", "플래시 16 MB", "SPI7 (4선)", I), ("AT24C32", "ESC EEPROM", "ESC I2C", E), ("크리스털", "24 MHz", "XTAL", G))):
+        x = MX + k * 138
+        box(x, 144, 124, 56, t, sub, *col)
+        wire([(x + 62, 202), (x + 62, MY - 2)], port != "XTAL")
+        text(x + 62, MY + 20, port, 13, "bold", "middle", "#fff")
+    text(MX + MW / 2, MY + MH - 12, "JTAG · UART0", 13, "bold", "middle", "#fff")
+    wire([(MX + MW / 2, MY + MH + 2), (MX + MW / 2, 780)])
+    box(MX + 80, 782, MW - 160, 56, "J3 · JTAG 패드", "아랫면 1.27 mm 2×5, 집게용", *U)
+
+    # 전원
+    P = ("#d64545", "#fef5f5")
+    rect(SX + 14, 862, SW - 28, 188, "#fffdfd", "#e3b5b5", 10)
+    text(SX + 30, 888, "전원", 16, "bold", fill=P[0])
+    box(30, 930, 200, 56, "3.3 V 전원", "캐리어에서 공급", *P, dash=True)
+    text((232 + SX) / 2, 950, "6", 12.5, "bold", "middle", "#444")
+    wire([(232, 958), (SX + 36, 958)], False)
+    box(SX + 38, 930, 130, 56, "+3V3", "J1 · J2 · J3", *P)
+    x0, xm, x1, x2, xe = SX + 168, 492, 526, 776, SX + SW - 30
+    path([(x0, 958), (xm, 958)], "#666", 1.8)
+    path([(xm, 899), (xm, 1017)], "#666", 1.8)
+    for y in (899, 958, 1017):
+        wire([(xm, y), (x1 - 2, y)], False)
+    box(x1, 876, xe - x1, 46, "MCU IO · 플래시 · EEPROM", "", *P)
+    for y, a, b in ((958, ("페라이트 비드", "L1"), ("+3V3A", "MCU 아날로그 전원")), (1017, ("MCU 내장 DCDC", "인덕터 L2 4.7 µH"), ("VDD_SOC", "MCU 코어 전원"))):
+        box(x1, y - 23, 190, 46, *a, *P)
+        wire([(x1 + 192, y), (x2 - 2, y)], False)
+        box(x2, y - 23, xe - x2, 46, *b, *P)
+    save("som-block.svg")
+
+
 def tables(ext):
     """README 의 <!-- EXT-x --> 와 <!-- /EXT-x --> 사이를 헤더 핀 줄 모양 그대로의 표로 바꾼다."""
     f = os.path.join(ROOT, "README.md")
@@ -309,4 +530,6 @@ if __name__ == "__main__":
     e = ext_pins()
     pinout(e)
     block()
+    som_pinout(e)
+    som_block()
     tables(e)
