@@ -205,9 +205,13 @@ JTAG 의 `RX`/`TX` 는 이 보드 기준입니다. `TX` 가 MCU 출력입니다.
 
 DBG 포트로는 ISP 를 할 수 없습니다. 부트롬이 쓰는 UART 는 UART0 이고, DBG 포트는 UART14 에 연결되어 있습니다.
 
-## 보드 윗면
+## 보드 윗면과 아랫면
 
 <img src="docs/images/board-top.png" width="760" alt="BARAM-ECAT-H6E R1.0 윗면 3D 모습">
+
+아랫면에는 부품이 없고, 확장 헤더와 JTAG, QWIIC 의 핀 이름이 있습니다. 뒤집어 본 모습이라 좌우가 윗면과 반대입니다.
+
+<img src="docs/images/board-bottom.png" width="760" alt="BARAM-ECAT-H6E R1.0 아랫면 3D 모습. 위쪽 EXT-R 과 JTAG, 아래쪽 EXT-L, 오른쪽 QWIIC 두 개의 핀 이름이 인쇄되어 있음">
 
 ## SoM: BARAM-H6E-SOM
 
