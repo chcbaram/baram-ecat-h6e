@@ -211,7 +211,7 @@ DBG 포트로는 ISP 를 할 수 없습니다. 부트롬이 쓰는 UART 는 UART
 
 ## 생산 파일
 
-[`hardware/production`](hardware/production) 에 JLCPCB 주문용 거버, BOM, 부품 좌표(CPL)가 있습니다. 부품은 45종 165개입니다.
+[`hardware/production/BARAM-ECAT-H6E`](hardware/production/BARAM-ECAT-H6E) 에 JLCPCB 주문용 거버, BOM, 부품 좌표(CPL)가 있습니다. 부품은 45종 165개입니다.
 
 - 4층, 1.6 mm. 이더넷과 USB 배선 폭은 적층 **JLC04161H-7628** 기준이므로 주문할 때 Specify Stackup 에서 이것을 고릅니다.
 - 비아는 모두 지름 0.45 mm, 구멍 0.2 mm 관통입니다.
@@ -222,7 +222,7 @@ DBG 포트로는 ISP 를 할 수 없습니다. 부트롬이 쓰는 UART 는 UART
 | 위치 | 내용 |
 |---|---|
 | [`hardware/BARAM-ECAT-H6E`](hardware/BARAM-ECAT-H6E) | EasyEDA Pro 프로젝트 (회로도 7페이지, PCB) |
-| [`hardware/production`](hardware/production) | 거버, BOM, CPL |
+| [`hardware/production`](hardware/production) | 거버, BOM, CPL (보드별 폴더) |
 | [`docs/STATUS.md`](docs/STATUS.md) | 진행 상태, 회로·배선 기준, 남은 확인 항목 |
 | [`docs/changes.md`](docs/changes.md) | 설계 중 바뀐 결정과 확장 핀 표 원본 |
 | [`docs/ethercat-devboard-handoff-v2.md`](docs/ethercat-devboard-handoff-v2.md) | 처음 요구사항 문서 (바뀐 내용은 `changes.md` 가 우선) |

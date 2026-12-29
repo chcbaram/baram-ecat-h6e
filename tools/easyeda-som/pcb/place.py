@@ -15,7 +15,7 @@ if LOGO:
     LB=(LOGO[0],LOGO[1]-LOGO[2]*.232561,LOGO[0]+LOGO[2],LOGO[1])
 if __name__=='__main__':
     import backsilk; w,h,r,_=backsilk.BOX; box.append((-w/2,-h/2,w/2,h/2,4,r))
-    miss=sorted(set(PARTS)-set(pos)); print('배치',len(pos),'/',len(PARTS),'빠짐',miss)
+    miss=sorted(set(PARTS)-set(pos)-{'J3'}); print('배치',len(pos),'/',len(PARTS),'빠짐',miss)
     G={r:geom(r) for r in pos}; Z={r:phys(r,G) for r in pos}; bad=len(miss); L=list(G); TOL=.05
     def E(*a):
         global bad; bad+=1; print(*a)
@@ -78,11 +78,12 @@ if __name__=='__main__':
     bad+=backsilk.check(); backsilk.preview(B+'back.png')
     print('핵심 거리',n,'개, 기준 초과',far); print('문제',bad)
     mil=lambda v:round(v/.0254,4); xy=lambda x,y:dict(zip('xy',out(x,y)))
-    json.dump(dict(parts={r:dict(**xy(x,y),rot=ro%360) for r,(x,y,ro) in pos.items()},
+    json.dump(dict(parts={**{r:dict(**xy(x,y),rot=ro%360) for r,(x,y,ro) in pos.items()},'J3':dict(**xy(JX,JY),rot=180,layer=2)},   # J3: 아랫면 JTAG 패드. EasyEDA 는 아랫면 부품을 위아래로 뒤집어 놓으므로 180도 돌린다
+       
         texts=[dict(s=t,**xy(x,y),size=mil(sz),lw=mil(lw),rot=ro%360,layer=la) for t,x,y,sz,lw,ro,la in txt],
         boxes=[[*out(a,d),mil(c-a),mil(d-b),la,*map(mil,r)] for a,b,c,d,la,*r in box],lines=[[[v for p in pts for v in out(*p)],mil(lw),la] for pts,lw,la in lin],
         outline=[mil(W),mil(H),mil(K.CORNER)],holes=[out(x,y) for x,y in HOLES],hole=[mil(HOLE_D),mil(HOLE_PAD)],
-        jpads=[[n,*out(x,y),mil(d),net,mil(h)] for n,x,y,d,net,h in JPAD],
+        jpads=[],
         logo=[*out(LOGO[0]+(LOGO[2] if LOGO[3]==4 else 0),LOGO[1]),mil(LOGO[2]),mil(LB[3]-LB[1]),0,LOGO[3]] if LOGO else None,images=backsilk.images(out,mil)),open(B+'place.json','w'),ensure_ascii=False)
     old=B+'pcb_applied.json'; old=json.load(open(old)) if os.path.exists(old) else {}
     t=K.render(open(os.path.dirname(os.path.abspath(__file__))+'/apply.tpl.js',encoding='utf-8').read())

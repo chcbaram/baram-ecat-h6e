@@ -9,7 +9,7 @@ NL=J.get('layers',4); CU={2:(1,2),4:(1,15,16,2),6:(1,15,16,17,18,2)}[NL]   # 구
 W,HT=map(float,J['size']); EX,EY=W/2,HT/2; CORNER=J.get('corner',2)
 HOLE=dict(dict(inset=3,d=3.2,pad=5.4,keep=3.1),**J.get('hole',{}))   # M3 서포트
 SCH,BOARD,PCBN,PAGES=J['schematic'],J['board'],J['pcb_name'],J['pages']
-JS={'{{PCB}}':IDS.get('pcb',''),'{{BUILD}}':B,'{{SCH}}':SCH,'{{BOARD}}':BOARD,'{{PCBN}}':PCBN,'{{EX}}':repr(EX),'{{EY}}':repr(EY),'{{LAYERS}}':str(NL)}
+JS={'{{PAGE_CONN}}':IDS.get('pages',{}).get('CONN',''),'{{PCB}}':IDS.get('pcb',''),'{{BUILD}}':B,'{{SCH}}':SCH,'{{BOARD}}':BOARD,'{{PCBN}}':PCBN,'{{EX}}':repr(EX),'{{EY}}':repr(EY),'{{LAYERS}}':str(NL)}
 def render(t,**kv):   # JS 안의 {{이름}} 을 보드 값으로 바꾼다
     for k,v in {**JS,**{'{{%s}}'%k:v for k,v in kv.items()}}.items(): t=t.replace(k,str(v))
     if '{{' in t: raise SystemExit('채우지 못한 값: '+t[t.index('{{'):][:40])

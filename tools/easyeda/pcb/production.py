@@ -1,7 +1,7 @@
 """EasyEDA 에서 뽑은 원본(gerber.zip, 비아를 뺀 pads.zip, bom.csv, pos.csv)으로 JLCPCB 발주 파일을 만든다.
-python3 pcb/production.py <원본 폴더> → hardware/production/. 원본 뽑는 법은 README '생산 파일'"""
+python3 pcb/production.py <원본 폴더> → hardware/production/BARAM-ECAT-H6E/. 원본 뽑는 법은 README '생산 파일'"""
 import collections,csv,io,os,re,sys,zipfile
-S=sys.argv[1]; H=os.path.dirname(os.path.abspath(__file__)); O=os.path.join(H,'../../../hardware/production/'); N='BARAM-ECAT-H6E_R1.0'; os.makedirs(O,exist_ok=True)
+S=sys.argv[1]; H=os.path.dirname(os.path.abspath(__file__)); O=os.path.join(H,'../../../hardware/production/BARAM-ECAT-H6E/'); N='BARAM-ECAT-H6E_R1.0'; os.makedirs(O,exist_ok=True)
 def drl(t):
     T={a:float(x) for a,x in re.findall(r'^(T\d+)C([\d.]+)',t,re.M)}; k=None; P=[]
     for l in t.splitlines():

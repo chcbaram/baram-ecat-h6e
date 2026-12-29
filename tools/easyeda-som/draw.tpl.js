@@ -48,7 +48,8 @@ for(const c of [...all.filter(isU1),...keepC.values()])for(const p of await c.ge
   const r=await eda.sch_SourcePin.setNoConnect({...base,primitiveId:c.getState_PrimitiveId(),pinId:p.getState_PrimitiveId(),noConnect:false});if(!r||!r.ok)err.push(['nc off',p.getState_PinNumber(),JSON.stringify(r&&r.error)])}
 if(k)await S(1500)}
 const devs={};const ids=[...new Set(P.comps.filter(c=>!keepC.has(c.ref)).map(c=>c.lcsc))].filter(i=>!FIX[i]);
-for(const i of ids){const r=await eda.lib_Device.getByLcscIds([i]);if(r&&r[0])devs[i]=r[0];else err.push('nodev '+i)}
+for(const i of ids){const r=/^C\d+$/.test(i)?await eda.lib_Device.getByLcscIds([i]):(await eda.lib_Device.search(i,'project')).filter(x=>x.name===i);   // C 번호가 아니면 프로젝트 라이브러리의 부품(setup/jtag_lib.js)
+ if(r&&r[0])devs[i]=r[0];else err.push('nodev '+i)}
 Object.assign(devs,FIX);
 const made={};
 for(const c of P.comps){try{

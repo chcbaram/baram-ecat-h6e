@@ -1,7 +1,7 @@
 """EasyEDA 에서 뽑은 원본(gerber.zip, 비아를 뺀 pads.zip, bom.csv, pos.csv)으로 JLCPCB 발주 파일을 만든다.
-python3 pcb/production.py → hardware/production/. 원본은 먼저 build/js/pcb_production.js 로 뽑는다"""
+python3 pcb/production.py → hardware/production/BARAM-H6E-SOM/. 원본은 먼저 build/js/pcb_production.js 로 뽑는다"""
 import collections,csv,io,os,re,sys,zipfile
-H=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(H,'../build/prod'); O=os.path.join(H,'../../../hardware/production/'); N='BARAM-H6E-SOM_R1.0'; os.makedirs(O,exist_ok=True)
+H=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(H,'../build/prod'); O=os.path.join(H,'../../../hardware/production/BARAM-H6E-SOM/'); N='BARAM-H6E-SOM_R1.0'; os.makedirs(O,exist_ok=True)
 def drl(t):
     T={a:float(x) for a,x in re.findall(r'^(T\d+)C([\d.]+)',t,re.M)}; k=None; P=[]
     for l in t.splitlines():
@@ -15,7 +15,8 @@ with zipfile.ZipFile(f'{O}Gerber_{N}.zip','w',zipfile.ZIP_DEFLATED) as Z:
     for n in A.namelist():
         if n.startswith('Gerber_') or n.endswith('.DRL'): Z.writestr(n,B.read(f) if n==f else A.read(n))
 R=lambda f:list(csv.DictReader(io.StringIO(open(f'{S}/{f}',encoding='utf-16').read()),delimiter='\t'))
-b,p=R('bom.csv'),R('pos.csv'); mm=lambda v:'%.4f'%float(v.replace('mm',''))
+b,p=R('bom.csv'),R('pos.csv'); X={d for r in b for d in r['Designator'].split(',')}; no=[r['Designator'] for r in p if r['Designator'] not in X]; assert no==['J3'],no; p=[r for r in p if r['Designator'] in X]   # J3(JTAG 패드)는 BOM 에 없는 부품이라 좌표에서도 뺀다
+mm=lambda v:'%.4f'%float(v.replace('mm',''))
 def out(n,head,rows):
     with open(O+n,'w',newline='',encoding='utf-8-sig') as h: w=csv.writer(h); w.writerow(head); w.writerows(rows)
 out(f'BOM_{N}.csv',['Comment','Designator','Footprint','JLCPCB Part #','Manufacturer Part','Quantity'],[[r['Comment'],r['Designator'],r['Footprint'],r['Supplier Part'],r['Manufacturer Part'],r['Quantity']] for r in b])

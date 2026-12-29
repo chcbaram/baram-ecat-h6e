@@ -68,6 +68,6 @@ EasyEDA Pro 4.1.140 공식 MCP(`easyeda-pro`)로 회로도를 그린다. 핸드�
 ## 생산 파일
 
 1. PCB 탭을 활성으로 두고 `pcb/production.js` 를 invoke (원본을 `build/prod/` 에 저장).
-2. `python3 pcb/production.py build/prod` → `hardware/production/` 에 거버 zip, BOM, CPL(좌표).
+2. `python3 pcb/production.py build/prod` → `hardware/production/BARAM-ECAT-H6E/` 에 거버 zip, BOM, CPL(좌표).
 
 EasyEDA v4.1.140 은 비아 구멍을 `Drill_PTH_Through.DRL` 과 `Drill_PTH_Through_Via.DRL` 에 두 번 넣는다. `production.py` 가 앞 파일을 부품 구멍만 있는 것으로 바꾸고, 두 파일의 합이 원본과 같은지 확인한다.

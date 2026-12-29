@@ -13,6 +13,8 @@ def conn(cx,ref):
     for n in(82,81): pg.wire(j(n),(j(n)[0],t))
     pg.wire((cx-10,t),(cx+10,t)); pg.wire((cx+10,t),(x,t)); pg.wire((x,t),(x,g)); pg.gnd(x,g)
 conn(420,'J1'); conn(1230,'J2')
-# ---- 아랫면 JTAG 패드: 부품이 아니라 PCB 에 직접 그린 패드(pcb/layout.py). 순서는 BARAM-JTAG 10핀과 같다
-pg.text(220,250,'JTAG 패드 (아랫면, 1.27 mm 2x5, 부품 없음)',20)
-for i,t in enumerate(('1 3V3','2 TDO','3 TDI','4 TCK','5 TMS','6 TRST','7 DBG_RX','8 DBG_TX','9 GND','10 GND')): pg.text(220+130*(i//2),210-25*(i%2),t,12)
+# ---- 아랫면 JTAG 패드: 프로젝트 라이브러리의 부품(setup/jtag_lib.js). BOM 에서 뺀다. 순서는 BARAM-JTAG 10핀과 같다. 자리는 pcb/layout.py
+JTAG='+3V3 JTAG_TDO JTAG_TDI JTAG_TCK JTAG_TMS JTAG_TRST DBG_RX DBG_TX GND GND'.split()
+pg.text(220,255,'J3',20); pg.text(220,230,'JTAG 패드 (아랫면, 1.27 mm 2x5). 집게로 집는 자리라 부품은 없다. 1·2번은 도금 구멍 0.6 mm',12)
+j=pg.comp('JTAG_PAD_2x5_P1.27','J3',420,180); j.nobom=True
+for n,net in enumerate(JTAG,1): pg.stub(j(n),net,'L' if n%2 else 'R',60)
