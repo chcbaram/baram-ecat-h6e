@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1236" width="1400" height="1236" role="img" aria-labelledby="t"><title id="t">BARAM-H6E-MINI R1.0 커넥터 핀맵</title>
 <rect x="0" y="0" width="1400" height="1236" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
 <text x="40" y="50" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#222">BARAM-H6E-MINI R1.0 — Connector Pinout</text>
-<text x="40" y="78" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#555">보드 윗면, 가로 화면 기준 · 색 칸은 MCU 핀 이름 (보드 바텀 실크는 P 를 뺀 이름: PF13 → F13)</text>
+<text x="40" y="78" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#555">보드 윗면, 가로 화면 기준 · 색 칸은 MCU 핀 이름 (보드 바텀 실크는 P 를 뺀 이름: PF13 → F13) · EXT-R, EXT-L 의 탑 실크는 EX-R, EX-L</text>
 <rect x="262" y="318" width="875.6" height="533.5" rx="33" fill="#1f5fa8" stroke="#143f72" stroke-width="2"/>
 <circle cx="295" cy="818.5" r="29.7" fill="#d9b54a"/><circle cx="295" cy="818.5" r="17.6" fill="#fff"/>
 <circle cx="295" cy="351" r="29.7" fill="#d9b54a"/><circle cx="295" cy="351" r="17.6" fill="#fff"/>
@@ -122,7 +122,7 @@
 <text x="851.81" y="254.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 851.81 254.5)">PB24</text>
 <text x="851.81" y="222" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#333" transform="rotate(-90 851.81 222)">UART14 TX</text>
 <circle cx="460" cy="333.29" r="4.5" fill="#fff"/>
-<text x="450.1" y="338.29" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#fff">EXT-R</text>
+<text x="470.12" y="366.45" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#fff">EX-R</text>
 <text x="457.8" y="258" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="bold" text-anchor="end" fill="#222">EXT-R</text>
 <text x="457.8" y="278" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#555">2.54 mm 1×14</text>
 <rect x="470.12" y="822.24" width="391.16" height="27.94" rx="2" fill="#1d1d1d" stroke="none"/>
@@ -224,7 +224,7 @@
 <text x="851.81" y="915" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 851.81 915)">PF29</text>
 <text x="851.81" y="947.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="end" fill="#333" transform="rotate(-90 851.81 947.5)">I2C5 SCL</text>
 <circle cx="460" cy="836.21" r="4.5" fill="#fff"/>
-<text x="450.1" y="841.21" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#fff">EXT-L</text>
+<text x="470.12" y="813.05" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#fff">EX-L</text>
 <text x="457.8" y="899.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="bold" text-anchor="end" fill="#222">EXT-L</text>
 <text x="457.8" y="919.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#555">2.54 mm 1×14</text>
 <rect x="874.7" y="321.85" width="187" height="50.6" rx="3" fill="#8d8a80" stroke="#555"/>
@@ -353,6 +353,27 @@
 <text x="1026.5" y="820.85" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#fff">RUN</text>
 <rect x="997.9" y="831.7" width="22" height="12.1" rx="2" fill="#ff6b6b" stroke="none"/>
 <text x="1026.5" y="841.75" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#fff">ERR</text>
+<path d="M400.27 339.01L400.27 302L240 302" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="377.17" y="321.41" width="46.2" height="35.2" rx="4" fill="#d8cfc0" stroke="#999"/>
+<circle cx="400.27" cy="339.01" r="10" fill="#bfb4a2"/>
+<text x="369.4" y="339.01" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 369.4 339.01)">BTN</text>
+<text x="240" y="282" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#222">유저 버튼</text>
+<rect x="144" y="291" width="96" height="22" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<text x="192" y="306.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">PA09</text>
+<text x="136" y="306.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#555">누르면 LOW</text>
+<text x="240" y="565.6" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#222">유저 LED</text>
+<path d="M397.3 577.6L287.3 577.6L256 584.6L240 584.6" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="396.75" y="571.55" width="22" height="12.1" rx="2" fill="#7fe07f" stroke="none"/>
+<text x="425.9" y="581.6" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#fff">U0</text>
+<rect x="144" y="573.6" width="96" height="22" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<text x="192" y="589.1" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">PD30</text>
+<text x="136" y="589.1" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#555">HIGH 켜짐</text>
+<path d="M397.3 598.5L287.3 598.5L256 610.5L240 610.5" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="396.75" y="592.45" width="22" height="12.1" rx="2" fill="#7fe07f" stroke="none"/>
+<text x="425.9" y="602.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#fff">U1</text>
+<rect x="144" y="599.5" width="96" height="22" rx="4" fill="#5f6b7a" stroke="none" stroke-width="1"/>
+<text x="192" y="615" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">PD31</text>
+<text x="136" y="615" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#555">HIGH 켜짐</text>
 <rect x="40" y="1147" width="16" height="16" rx="3" fill="#d64545" stroke="none" stroke-width="1"/>
 <text x="62" y="1160" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#222">전원</text>
 <rect x="116" y="1147" width="16" height="16" rx="3" fill="#3b3b3b" stroke="none" stroke-width="1"/>

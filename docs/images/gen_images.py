@@ -554,7 +554,7 @@ def mini_pinout(ext):
 
     begin(W, H, "BARAM-H6E-MINI R1.0 커넥터 핀맵")
     text(40, 50, "BARAM-H6E-MINI R1.0 — Connector Pinout", 26, "bold")
-    text(40, 78, "보드 윗면, 가로 화면 기준 · 색 칸은 MCU 핀 이름 (보드 바텀 실크는 P 를 뺀 이름: PF13 → F13)", 15, fill="#555")
+    text(40, 78, "보드 윗면, 가로 화면 기준 · 색 칸은 MCU 핀 이름 (보드 바텀 실크는 P 를 뺀 이름: PF13 → F13) · EXT-R, EXT-L 의 탑 실크는 EX-R, EX-L", 15, fill="#555")
     rect(BX, BY, BW, BH, "#1f5fa8", "#143f72", 3 * S, 2)
     for x in (-36.8, 36.8):
         for y in (-21.25, 21.25):
@@ -588,7 +588,7 @@ def mini_pinout(ext):
             if fn:
                 text(x + 4.5, BY - 96 if up else BY + BH + 96, fn, 12.5, "normal", "start" if up else "end", "#333", rotate=-90)
         add(f'<circle cx="{X(SX - 18.7):g}" cy="{Y(y):g}" r="4.5" fill="#fff"/>')
-        text(X(SX - 19.6), Y(y) + 5, f"EXT-{side}", 14, "bold", "end", "#fff")
+        text(X(SX - 17.78), Y(20.3 if up else -20.3) + 5, f"EX-{side}", 14, "bold", "start", "#fff")
         text(X(SX - 18.9), BY - 60 if up else BY + BH + 48, f"EXT-{side}", 17, "bold", "end")
         text(X(SX - 18.9), BY - 40 if up else BY + BH + 68, "2.54 mm 1×14", 13, "normal", "end", "#555")
 
@@ -647,6 +647,26 @@ def mini_pinout(ext):
     for y, n, col in ((-19.2, "PWR", "#7fe07f"), (-21.1, "RUN", "#7fe07f"), (-23, "ERR", "#ff6b6b")):
         bx(28.1, y, 2, 1.1, col, rx=2)
         text(X(29.7), Y(y) + 4, n, 11.5, "bold", "start", "#fff")
+
+    # 유저 버튼, 유저 LED: 핀 이름은 왼쪽 바깥에
+    def ltag(y, pin, note):
+        rect(BX - 118, y - 11, 96, 22, K["sys"], rx=4)
+        text(BX - 70, y + 4.5, pin, 13, "bold", "middle", "#fff")
+        text(BX - 126, y + 4.5, note, 13, "normal", "end", "#555")
+
+    x, y = X(-27.23), Y(22.34)
+    path([(x, y), (x, BY - 16), (BX - 22, BY - 16)])
+    bx(-27.23, 22.34, 4.2, 3.2, "#d8cfc0", "#999", 4)
+    add(f'<circle cx="{x:g}" cy="{y:g}" r="10" fill="#bfb4a2"/>')
+    text(X(-30.4) + 4, y, "BTN", 11.5, "bold", "middle", "#fff", rotate=-90)
+    text(BX - 22, BY - 36, "유저 버튼", 16, "bold", "end")
+    ltag(BY - 16, "PA09", "누르면 LOW")
+    text(BX - 22, Y(0.65) - 12, "유저 LED", 16, "bold", "end")
+    for y, ty, n, pin in ((0.65, Y(0.65) + 7, "U0", "PD30"), (-1.25, Y(-1.25) + 12, "U1", "PD31")):
+        path([(X(-27.5), Y(y)), (X(-37.5), Y(y)), (BX - 6, ty), (BX - 22, ty)])
+        bx(-26.55, y, 2, 1.1, "#7fe07f", rx=2)
+        text(X(-24.9), Y(y) + 4, n, 11.5, "bold", "start", "#fff")
+        ltag(ty, pin, "HIGH 켜짐")
 
     # 범례
     x, y = 40, H - 76

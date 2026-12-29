@@ -268,7 +268,7 @@ SoM 을 뺀 보드의 윗면과 아랫면입니다. 확장 헤더와 JTAG 의 �
 
 <a href="docs/images/mini-block.svg"><img src="docs/images/mini-block.svg" width="900" alt="BARAM-H6E-MINI 블록도. 가운데 SoM, 왼쪽에 CAN1 단자와 트랜시버, USB-C, JTAG, 버튼, 오른쪽에 RJ45 두 개와 LED, 위아래에 1×14 확장 헤더, 맨 아래에 전원 흐름"></a>
 
-<a href="docs/images/mini-pinout.svg"><img src="docs/images/mini-pinout.svg" width="1000" alt="BARAM-H6E-MINI R1.0 핀맵. 위에 EXT-R 과 JTAG, 아래에 EXT-L, 왼쪽에 CAN1 단자와 USB-C, 오른쪽에 RJ45 두 개, 가운데에 SoM 자리"></a>
+<a href="docs/images/mini-pinout.svg"><img src="docs/images/mini-pinout.svg" width="1000" alt="BARAM-H6E-MINI R1.0 핀맵. 위에 EXT-R 과 JTAG, 아래에 EXT-L, 왼쪽에 유저 버튼, CAN1 단자, 유저 LED, USB-C, 오른쪽에 RJ45 두 개, 가운데에 SoM 자리"></a>
 
 - **확장 헤더로 5 V 를 넣지 마세요.** 위 개발보드와 달리 역전류 차단 회로가 없어, USB 를 꽂은 채 넣으면 두 전원이 부딪힙니다.
 - IO 는 **3.3 V 전용**입니다. SPI5 네 핀(EXT-L 7~10번)은 ADC 로도 쓸 수 있습니다. 그 밖의 핀 기능은 위 [확장 헤더 표](#확장-헤더-ext-l-ext-r)에서 MCU 핀 이름으로 찾을 수 있습니다.
